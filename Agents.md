@@ -1,0 +1,21 @@
+_Warning: this is a work in progress! It is not exhaustive and anything you read here you should check before believing._
+
+# Overview
+The hierarchy of agent classes is like so:
+
+Agent
+
+-> SpecialisedAgent
+
+-----> ActiveAgent 
+
+---------> LocatedAgent
+
+-------------> Bacterium
+
+-----> InfoAgent
+
+Most agent processes are spread over a range of agent classes, and while this makes programming sense it can  hinder understanding of what agents are actually doing. This wiki page aims to rectify this.
+
+# Agent Processes
+## Birth
