@@ -5,4 +5,4 @@ _Warning: this is a work in progress! It is not exhaustive and anything you read
 `python --version`  
 The response should be something like  
 `Python 2.7.3`  
-If 
+If it's not, or you want to update Python, download the latest version of **Python 2** from [here](http://www.python.org/download/).
