@@ -14,3 +14,6 @@ Most agent processes are spread over a range of agent classes, and while this ma
 # Agent Processes
 ## Birth
 The creation of a new agent begins with cloning its parent (`Agent.clone()`). This clone is then registered with the agent grid (`Simulator.AgentContainer`) and given attributes inherited from its parent, either directly (e.g. baby `_family` = parent `_family`) or indirectly (e.g. baby `_genealogy` = parent `_genealogy` + 2^(parent `_generation`) ).
+# Growth
+Growth of a cell is entirely through the reactions catabolised by the particles of which it is comprised.
+The `grow()` function is in the agent class `ActiveAgent`.
