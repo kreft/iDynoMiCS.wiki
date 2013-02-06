@@ -7,7 +7,7 @@ The package download is of human-readable .java files and not the computer-reada
 The easiest is to use [Eclipse](http://www.eclipse.org/), which is the program we recommend to those who wish to develop iDynoMiCS. First import iDynoMiCS into Eclipse via `File > Import > General > Existing Projects into Workspace` and select the iDyonMiCS directory as the root directory of the project. Next check that that the build path is correct: right-click on the iDynoMiCS project on the left-hand side of the screen and choose properties. In `Java Build Path > Libraries` the 5 jar files from `iDynoMiCS/src/lib` should be listed along with the JRE System Library. If they're not there, then click `Add JARs...` and select them from `iDynoMiCS/src/lib`.  
 The next step is to build iDynoMiCS from within Eclipse. This can be done automatically as iDynoMiCS is run: `Run > Run` or the green button with a white arrow. If Eclipse asks for settings, choose a Java Application (not Applet) and idyno.Idynomics as the main class.
 
-### Ant
+### Apache Ant
 If you don't want to use Eclipse then Ant is an easy alternative. To check you have Ant, open a Command Window (Windows) or Terminal (Mac/Linux) and type  
 `ant -version`
 The response should be something like
