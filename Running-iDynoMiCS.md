@@ -9,8 +9,7 @@ The next step is to build iDynoMiCS from within Eclipse. This can be done automa
 
 ### Apache Ant
 If you don't want to use Eclipse then Ant is an easy alternative. To check you have Ant, open a Command Window (Windows) or Terminal (Mac/Linux) and type `ant -version`. The response should be something like
-`Apache Ant(TM) version 1.8.2 compiled on June 20 2012`
-If it's not, or you want to update Ant, download the latest version of Ant from [here](http://ant.apache.org/bindownload.cgi).
+`Apache Ant(TM) version 1.8.2 compiled on June 20 2012`. If it's not, or you want to update Ant, download the latest version of Ant from [here](http://ant.apache.org/bindownload.cgi).  
 To compile iDynoMiCS using Ant, change the curent working directory of your Command Window/Terminal to the iDynoMiCS directory and simply type
 `ant`
 Ant will use the build.xml file to compile all the .java files into the directory `iDynoMiCS/bin`.
