@@ -8,9 +8,7 @@ The easiest is to use [Eclipse](http://www.eclipse.org/), which is the program w
 The next step is to build iDynoMiCS from within Eclipse. This can be done automatically as iDynoMiCS is run: `Run > Run` or the green button with a white arrow. If Eclipse asks for settings, choose a Java Application (not Applet) and idyno.Idynomics as the main class.
 
 ### Apache Ant
-If you don't want to use Eclipse then Ant is an easy alternative. To check you have Ant, open a Command Window (Windows) or Terminal (Mac/Linux) and type  
-`ant -version`
-The response should be something like
+If you don't want to use Eclipse then Ant is an easy alternative. To check you have Ant, open a Command Window (Windows) or Terminal (Mac/Linux) and type `ant -version`. The response should be something like
 `Apache Ant(TM) version 1.8.2 compiled on June 20 2012`
 If it's not, or you want to update Ant, download the latest version of Ant from [here](http://ant.apache.org/bindownload.cgi).
 To compile iDynoMiCS using Ant, change the curent working directory of your Command Window/Terminal to the iDynoMiCS directory and simply type
