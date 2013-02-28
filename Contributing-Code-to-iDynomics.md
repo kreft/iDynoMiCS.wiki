@@ -11,12 +11,12 @@ To do this, you will need:
 
 1. In a web browser, navigate to the github website and log in to your git hub account. Then, search for the iDynomics repository (https://github.com/kreft/iDynoMiCS).
 
-2. The first thing to do is to get a copy of the latest release of the iDynomics code. From the iDynomics github repository, press the "Fork" button on the top right of the screen.
+1. The first thing to do is to get a copy of the latest release of the iDynomics code. From the iDynomics github repository, press the "Fork" button on the top right of the screen.
 
-3. Navigate to your own github account. You will see that you now have an "iDynomics" repository of your own, which you can make the required changes to. You will now want to clone that repository to one on your local machine. The use of git on your local machine is not really within the scope of this wiki, but if you were using a linux/mac machine, you would do this by: 
-_(i)_ opening a terminal
-_(ii)_ navigating to the folder where you wish to place the iDynomics code
-_(iii)_ typing 'git clone [the address of YOUR iDynomics repository]' at the prompt. You can get the address of your iDynomics repository by opening the repository in github and copying the URL at the top of the screen.
+1. Navigate to your own github account. You will see that you now have an "iDynomics" repository of your own, which you can make the required changes to. You will now want to clone that repository to one on your local machine. The use of git on your local machine is not really within the scope of this wiki, but if you were using a linux/mac machine, you would do this by: 
+* opening a terminal
+* navigating to the folder where you wish to place the iDynomics code
+* typing 'git clone [the address of YOUR iDynomics repository]' at the prompt. You can get the address of your iDynomics repository by opening the repository in github and copying the URL at the top of the screen.
 
 4. When you have your own local version, you will want to start a development 'branch'. This is required as github only allows you to submit one code change request per branch. Again you will need to refer to a tutorial on git for your local system, but in linux/mac you would do this by:
 _(i)_opening a terminal window and navigating to your local repository
