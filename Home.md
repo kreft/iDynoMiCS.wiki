@@ -8,5 +8,5 @@ While we make the code available under a GNU GPL type open source licence called
 
 **Popular Pages on this Wiki:**
 - Downloading the Code to run iDynomics
-[Downloading the Code to Contribute to iDynomics Future Development](https://github.com/kreft/iDynoMiCS/wiki/Contributing-Code-to-iDynomics)
+- [Downloading the Code to Contribute to iDynomics Future Development](https://github.com/kreft/iDynoMiCS/wiki/Contributing-Code-to-iDynomics)
 - Bug Reporting
