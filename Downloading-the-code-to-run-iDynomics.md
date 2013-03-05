@@ -2,7 +2,16 @@ The code to run iDynomics can be sourced in two ways:
 
 **A. Download the last official release**
 
-The github repository always contains the latest source code, fixes, and logs of current issues. However, if you simply want to run the tool, you can download the latest official release as a zip file. This is [available here](http://www.biosciences-labs.bham.ac.uk/kreftlab/iDynoMiCSv1_1.zip). Note that this does save you from creating a github account and cloning our repository, but you will not get the latest code (and thus any recent fixes that have been applied)
+The github repository always contains the latest source code, fixes, and logs of current issues. However, if you simply want to run the tool, you can download the latest official release as a zip file. This is [available here](http://www.biosciences-labs.bham.ac.uk/kreftlab/iDynoMiCSv1_1.zip). This zip file contains:
+* Source code
+* Input files for specifying simulation parameters
+* Matlab and R files for analyzing simulation output
+* POV-Ray include files to create movie frames from simulation output
+* Tutorial and papers (please do read these first!)
+* Utility scripts for starting iDynoMiCS, converting output files, etc.
+* iDynoMiCS logo files 
+
+Note that this does save you from creating a github account and cloning our repository, but you will not get the latest code (and thus any recent fixes that have been applied)
 
 **B. 'Fork' the latest code release on Github**
 
