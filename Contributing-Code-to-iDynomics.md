@@ -18,7 +18,7 @@ To do this, you will need:
 - navigating to the folder where you wish to place the iDynomics code
 - typing 'git clone [the address of YOUR iDynomics repository]' at the prompt. You can get the address of your iDynomics repository by opening the repository in github and copying the URL at the top of the screen.
 
-(iv) When you have your own local version, you will want to start a development 'branch'. This is required as github only allows you to submit one code change request per branch. Again you will need to refer to a tutorial on git for your local system, but in linux/mac you would do this by:
+(iv) When you have your own local version, you will want to start a development 'branch'. This is required as github only allows you to submit one code change request a time per branch. Again you will need to refer to a tutorial on git for your local system, but in linux/mac you would do this by:
 - opening a terminal window and navigating to your local repository
 - typing 'git branch [new branch name]'
 - changing into that branch by typing 'git checkout [new branch name]'
