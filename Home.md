@@ -7,8 +7,8 @@ We hope that non programmers will be able to use the software for a range of pro
 While we make the code available under a GNU GPL type open source licence called CeCILL, we ask you to register for free before you download the code. This will help us find out how many scientists are using iDynoMiCS, which we will use to support future grant applications to further develop the code, which in turn is in your interest. Also, any updates and questions from the user community will be accessible to registered users who do not opt out of subscribing to our user forum. 
 
 **Popular Pages on this Wiki:**
-- Links to required and optional additional software for running iDynomics
-- Downloading the code to run iDynomics
-- [Downloading the Code and Contributing to iDynomics Future Development](https://github.com/kreft/iDynoMiCS/wiki/Contributing-Code-to-iDynomics)
-- Bug Reporting
-- Suggesting Future Developments
+- [Links to required and optional additional software for running iDynomics](https://github.com/kreft/iDynoMiCS/wiki/Links-to-Required-&-Optional-Software)
+- [Downloading the code to run iDynomics](https://github.com/kreft/iDynoMiCS/wiki/Downloading-the-code-to-run-iDynomics)
+- [Downloading the code and contributing to iDynomics future development](https://github.com/kreft/iDynoMiCS/wiki/Contributing-Code-to-iDynomics)
+- [Bug reporting](https://github.com/kreft/iDynoMiCS/wiki/Bug-Reporting)
+- Suggesting future developments
