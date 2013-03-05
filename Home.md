@@ -12,6 +12,7 @@ While we make the code available under a GNU GPL type open source licence called
 - [Links to required and optional additional software for running iDynomics](https://github.com/kreft/iDynoMiCS/wiki/Links-to-Required-&-Optional-Software)
 - [Downloading the code to run iDynomics](https://github.com/kreft/iDynoMiCS/wiki/Downloading-the-code-to-run-iDynomics)
 - [Downloading the code and contributing to iDynomics future development](https://github.com/kreft/iDynoMiCS/wiki/Contributing-Code-to-iDynomics)
+- [Running iDynomics](https://github.com/kreft/iDynoMiCS/wiki/Running-iDynoMiCS)
 - [Bug reporting](https://github.com/kreft/iDynoMiCS/wiki/Bug-Reporting)
 - [Suggesting future improvements](https://github.com/kreft/iDynoMiCS/wiki/Suggesting-Future-Improvements)
 - [iDynomics License](https://github.com/kreft/iDynoMiCS/wiki/License)
