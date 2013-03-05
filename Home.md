@@ -1,5 +1,7 @@
 **Welcome to the iDynoMiCS wiki!**
 
+![iDynomics Logo](http://www.biosciences-labs.bham.ac.uk/kreftlab/idynomics/images/iDynoMiCS_logo.gif)
+
 iDynoMiCS has been developed by an international team of researchers in order to provide a common platform for further development of all individual-based models of microbial biofilms and such like. All features of various predecessor models have been merged and some new features added.
 
 We hope that non programmers will be able to use the software for a range of projects without having to be able to program Java since the properties of microbial species can be specified in an input file, and many options are also accessible by editing the input file. The current code and any future additions are made available upon publication of the work describing the respective code or additional features.
