@@ -7,4 +7,4 @@ See the page on Agent Birth Processes [here](https://github.com/kreft/iDynoMiCS/
 ## babyMassFrac and babyMassFracCV
 Species/Strain | bMF | bMFCV | Source | Notes
 --------|----|-------|--------|------
-_E. coli _ ML30 | 0.500 ± 0.002 | 0.0383 | [Marr, Harvey & Trentini (1966)](http://jb.asm.org/content/91/6/2388) | Glucose minimal medium at 30℃
+_E. coli_ ML30 | 0.500 ± 0.002 | 0.0383 | [Marr, Harvey & Trentini (1966)](http://jb.asm.org/content/91/6/2388) | Glucose minimal medium at 30℃
