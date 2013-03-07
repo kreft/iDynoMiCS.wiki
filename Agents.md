@@ -17,3 +17,4 @@ The creation of a new agent begins with cloning its parent (`Agent.clone()`). Th
 # Growth
 Growth of a cell is entirely through the reactions catabolised by the particles of which it is comprised.
 The `grow()` function is in the agent class `ActiveAgent`.
+In iDynoMiCS this is the fraction of total mass inherited by the newly-created bacterium. It takes a value between 0 and 1 (non-inclusive), and so the parent cell inherits _1 - babyMassFrac_ of the total mass of the pre-division cell. The coefficient of variation, babyMassFracCV, is a measure of stochasticity in the simulation
