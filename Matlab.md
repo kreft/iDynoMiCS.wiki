@@ -10,4 +10,5 @@ Verify that the folders are visible (as shown above), then click ‘Save’ and 
 
 ![Matlab](http://www.kieranalden.info/update/matlab2.jpg)
 
+***
 ### [Back to Required & Optional Software](https://github.com/kreft/iDynoMiCS/wiki/Required-&-Optional-Software) ###
