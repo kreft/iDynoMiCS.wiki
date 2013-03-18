@@ -8,20 +8,20 @@ We hope that non programmers will be able to use the software for a range of pro
 
 While we make the code available under a GNU GPL type open source licence called CeCILL, we ask you to register for free before you download the code. This will help us find out how many scientists are using iDynoMiCS, which we will use to support future grant applications to further develop the code, which in turn is in your interest. Also, any updates and questions from the user community will be accessible to registered users who do not opt out of subscribing to our user forum. 
 
-**Where To Start: The Tutorial
+**Where To Start: The Tutorial**
 - To get a better idea of what can be achieved using iDynomics, [this tutorial is the best place to start](https://github.com/kreft/iDynoMiCS/wiki/iDynomics-Tutorial).
 
-**Wiki Pages on Installing and Running iDynomics
+**Wiki Pages on Installing and Running iDynomics**
 - [Downloading the code to run iDynomics](https://github.com/kreft/iDynoMiCS/wiki/Downloading-the-code-to-run-iDynomics)
 - [Links to required and optional additional software for running iDynomics](https://github.com/kreft/iDynoMiCS/wiki/Links-to-Required-&-Optional-Software)
 - [Running iDynomics](https://github.com/kreft/iDynoMiCS/wiki/Running-iDynoMiCS)
 - [iDynomics License](https://github.com/kreft/iDynoMiCS/wiki/License)
 
-**Contributing to iDynomics Future Development
+**Contributing to iDynomics Future Development**
 - [Downloading the code and contributing to iDynomics future development](https://github.com/kreft/iDynoMiCS/wiki/Contributing-Code-to-iDynomics)
 - [Using the Github Repository with Eclipse](https://github.com/kreft/iDynoMiCS/wiki/Using-Github-with-Eclipse)
 - [Bug reporting](https://github.com/kreft/iDynoMiCS/wiki/Bug-Reporting)
 - [Suggesting future improvements](https://github.com/kreft/iDynoMiCS/wiki/Suggesting-Future-Improvements)
 
-**Developer Specific Help Pages
+**Developer Specific Help Pages**
 - [Updating and Releasing a New Stable Version](https://github.com/kreft/iDynoMiCS/wiki/Developers:-Updating-and-Releasing-a-New-Version)
