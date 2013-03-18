@@ -11,4 +11,6 @@ QuietPOV is a GUI Extension for POV-Ray for Windows that allows the user to star
 ![PovRay1](http://www.kieranalden.info/update/povray2.jpg)
 ![PovRay1](http://www.kieranalden.info/update/povray3.jpg)
 
+
+***
 ### [Back to Required & Optional Software](https://github.com/kreft/iDynoMiCS/wiki/Required-&-Optional-Software) ###
