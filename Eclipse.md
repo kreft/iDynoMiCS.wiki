@@ -14,4 +14,5 @@ There is one additional setting to change in order to make use of Eclipse friend
 
 ![Eclipse](http://www.kieranalden.info/update/eclipse2.jpg)
 
+***
 ### [Back to Required & Optional Software](https://github.com/kreft/iDynoMiCS/wiki/Required-&-Optional-Software) ###
