@@ -15,12 +15,12 @@ eStates<- readEnv('~/Results/2010')
 
 The following functions can then utilise this data:
 
-**plotAgents(agent_state_data)**. This routine will plot all the agents for a particular iterate using the ‘agent_State’ file, useful for examining the location of each species within the biofilm. Each agent is represented by a circle coloured for each species, but note that the sizes of the circles DO NOT correspond to the actual sizes of the agents. If you want a plot of the agents with the correct agent sizes, use POV-Ray to render the pov file outputted by iDynoMiCS. You can pass this function either the number of the iteration file you want read in (in the current folder), or you can pass it the variable (a list) containing the data you have already read (If you read all the files in using the readState or readEnv functions, this can be achieved by plotAgents(Name_of_agent_variable[iteration_no,]). 
+**plotAgents(agent_state_data)**: This routine will plot all the agents for a particular iterate using the ‘agent_State’ file, useful for examining the location of each species within the biofilm. Each agent is represented by a circle coloured for each species, but note that the sizes of the circles DO NOT correspond to the actual sizes of the agents. If you want a plot of the agents with the correct agent sizes, use POV-Ray to render the pov file outputted by iDynoMiCS. You can pass this function either the number of the iteration file you want read in (in the current folder), or you can pass it the variable (a list) containing the data you have already read (If you read all the files in using the readState or readEnv functions, this can be achieved by plotAgents(Name_of_agent_variable[iteration_no,]). 
 Examples:
 plotAgents(aStates[1,])
 plotAgents(0)
 
-**plotTimeCourseAgents(agent_state_data)**. This will plot the abundance of each species at each iteration. If you pass this no arguments, it will read in all the agent state CSV files in the current folder. Otherwise, it will work with the list of states you pass to it. It will output not only the graph, but also the species abundances, that can be fed into simpsonIndex() as described below.
+**plotTimeCourseAgents(agent_state_data)**: This will plot the abundance of each species at each iteration. If you pass this no arguments, it will read in all the agent state CSV files in the current folder. Otherwise, it will work with the list of states you pass to it. It will output not only the graph, but also the species abundances, that can be fed into simpsonIndex() as described below.
 Examples:
 abundances <- plotTimeCourseAgents(aStates)
 abundances <- plotTimeCourseAgents()
@@ -29,16 +29,16 @@ abundances <- plotTimeCourseAgents()
 Examples:
 diversity <- simpsonIndex(abundances)
 
-**plotTimeCourseAbund(AgentStates)**. This routine plots the sum of all the abundances of all species at each iteration. If you pass this no arguments, it will read in all the agent state CSV files in the current folder. Otherwise, it will work with the list of states you pass to it.
+**plotTimeCourseAbund(AgentStates)**: This routine plots the sum of all the abundances of all species at each iteration. If you pass this no arguments, it will read in all the agent state CSV files in the current folder. Otherwise, it will work with the list of states you pass to it.
 Examples:
 plotTimeCourseAbund(aStates)
 plotTimeCourseAbund()
 
-**plotContour(iterate, solute)**. This routine draws a contour graph of the solute concentration field at iteration iterate. Iterate can either be the number of the file you want to read in, or a list object already present, solute should be the numeric ID of the solute you want the contours for.
+**plotContour(iterate, solute)**: This routine draws a contour graph of the solute concentration field at iteration iterate. Iterate can either be the number of the file you want to read in, or a list object already present, solute should be the numeric ID of the solute you want the contours for.
 Examples
 ctours <- plotContour(aStates[1,], 1)
 ctours <- plotContour(0,1)
 
-**overlay(picture, contours)**. This routine takes an image rendered in POV-Ray and plots the contour data on top. Picture is the path to the image (image must be in jpg format), and contours is the data returned by plotContour().
+**overlay(picture, contours)**: This routine takes an image rendered in POV-Ray and plots the contour data on top. Picture is the path to the image (image must be in jpg format), and contours is the data returned by plotContour().
 Example:
 Overlay('~/it(0).jpg', ctours)
