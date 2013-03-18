@@ -15,7 +15,7 @@ The iDynoMiCS code can be accessed in two different ways.
 
 1. If you want to be at the 'bleeding edge', then you can download the version from the Github repository. This version will contain alterations and fixes that have yet to be rolled into a stable update. As this is the case, the version may not necessarily be as stable as the last stable release. However, if you wish to go down this route, follow the instructions in [Section B: Downloading the code to run iDynomics](https://github.com/kreft/iDynoMiCS/wiki/Downloading-the-code-to-run-iDynomics)
 
-* [Matlab](http://www.mathworks.co.uk/products/matlab/)
+### [Matlab](http://www.mathworks.co.uk/products/matlab/) ###
 
 The Matlab software requires a software license, though many universities have a site-license allowing use on your own computer; check with your IT department regarding Matlab availability. If you do not have access to Matlab, you may consider the open-source software [Octave](http://www.gnu.org/software/octave/) as an alternative.
 
@@ -25,7 +25,7 @@ In order to use the provided Matlab routines, you need to add the iDynoMiCS Matl
 
 Verify that the folders are visible (as shown above), then click ‘Save’ and ‘Close’. Test that the path is correct by typing _**help showRunInfo**_ at the Matlab command line; there will be no error if the path was set correctly.
 
-* [POV-Ray for rendering images (we have been using version 3.6)](http://www.povray.org/download/#binaries)
+### [POV-Ray for rendering images (we have been using version 3.6)](http://www.povray.org/download/#binaries) ###
 
 Install POV-Ray from the link above. When choosing the installation directory, it will make things easier later if you pick a path easy to write (e.g. C:\idynomics\povray). You can define the rendering settings using .ini files. One example can be seen in the file example_povray.ini that we have included in the "povray_ini_inc_files" folder within the iDynomics download. This example renders images in .png format and sets the width/height of the images to 780 pixels. You can load this file from PovRay, check under the _**Render**_ menu the option **Edit settings/render** and browse to the directory containing the example_povray.ini file. Then choose _**Set but don't Render**_ and PovRay will now use the settings contained in the ini file to render the images.
 
@@ -37,7 +37,7 @@ QuietPOV is a GUI Extension for POV-Ray for Windows that allows the user to star
 
 [IMAGE]
 
-* [Eclipse Classic SDK (we have been using release 3.6)](http://www.eclipse.org/downloads/)
+### [Eclipse Classic SDK (we have been using release 3.6)](http://www.eclipse.org/downloads/) ###
 
 The Eclipse software is really only necessary if you are interested in exploring or further developing the iDynoMiCS source code. Download the newest stable release from the link above and install Eclipse into the directory of your choice (the local directory holding the iDynoMiCS software is fine). At the root of the eclipse directory, there is an executable file called _**eclipse.exe**_ that you will use to launch Eclipse. To create a desktop shortcut for this executable, right-click on the .exe file and choose _**Send to -> Desktop**_. You should also add a shortcut to your Start menu folder for convenience. 
 
@@ -51,12 +51,12 @@ There are other sections of this wiki that detail how to contribute to the devel
 
 There is one additional setting to change in order to make use of Eclipse friendlier. From the _**Package Explorer**_ perspective on the left, click on the small downward arrow (called the _**View**_ Menu, shown in a red circle on the next figure) and choose _**Package Presentation -> Hierarchical**_. Then on the left side of the screen you have a browser to navigate easily through the packages, and on the right side you can find an outline which summarizes all the methods of the current class.
 
-* [ImageMagick for modifying and converting output images and movies (used by some Matlab scripts)](http://www.imagemagick.org/script/binary-releases.php)
+### [ImageMagick for modifying and converting output images and movies (used by some Matlab scripts)](http://www.imagemagick.org/script/binary-releases.php) ###
 
 ImageMagick is a set of tools for manipulation of images, and is used by several Matlab routines in order to render simulation output and create animations of the biofilm state during a simulation. You may download an installer for the ImageMagick suite from the link above. Look for the _**Binary Releases**_ link on the left, and you can just choose their suggested download for your particular platform. It is okay to install to the default location.
 
 
-### Optional Software
+## Optional Software
 
 Also, you could use the following:
 * [R for statistical computing (we have been using version 2.16)](http://www.r-project.org/)
