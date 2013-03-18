@@ -6,4 +6,5 @@ The iDynoMiCS code can be accessed in two different ways.
 
 1. If you want to be at the 'bleeding edge', then you can download the version from the Github repository. This version will contain alterations and fixes that have yet to be rolled into a stable update. As this is the case, the version may not necessarily be as stable as the last stable release. However, if you wish to go down this route, follow the instructions in [Section B: Downloading the code to run iDynomics](https://github.com/kreft/iDynoMiCS/wiki/Downloading-the-code-to-run-iDynomics)
 
+***
 ### [Back to Required & Optional Software](https://github.com/kreft/iDynoMiCS/wiki/Required-&-Optional-Software) ###
