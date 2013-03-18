@@ -25,4 +25,6 @@ Also, you could use the following:
 
 * [IrfanView, a fast graphic viewer, converter, etc. for Windows](http://www.irfanview.com/)
 
+
+***
 ### [Back to Tutorial Main Menu](https://github.com/kreft/iDynoMiCS/wiki/iDynomics-Tutorial) ###
