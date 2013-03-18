@@ -21,9 +21,11 @@ The Matlab software requires a software license, though many universities have a
 
 In order to use the provided Matlab routines, you need to add the iDynoMiCS Matlab routines to your Matlab path. To do this, open Matlab and choose _**File -> Set Path**_. Press the _**Add with Subfolders**_ button, and choose the _**iDynoMiCS\results_analysis_matlab**_ directory. 
 
-[IMAGES]
+![Matlab](http://www.kieranalden.info/update/matlab1.jpg)
 
 Verify that the folders are visible (as shown above), then click ‘Save’ and ‘Close’. Test that the path is correct by typing _**help showRunInfo**_ at the Matlab command line; there will be no error if the path was set correctly.
+
+![Matlab](http://www.kieranalden.info/update/matlab2.jpg)
 
 ### [POV-Ray for rendering images (we have been using version 3.6)](http://www.povray.org/download/#binaries) ###
 
