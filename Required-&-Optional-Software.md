@@ -1,5 +1,4 @@
-## Required and Optional Software for Running iDynoMiCS ##
-
+## Required Software for Running iDynoMiCS ##
 
 iDynomics requires the following software and toolkits. Read through the detail on each and then return to this page.
 
