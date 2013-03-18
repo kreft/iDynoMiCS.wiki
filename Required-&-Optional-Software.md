@@ -23,4 +23,4 @@ Also, you could use the following:
 * [Gifsicle for creating, cropping, optimizing animated gifs (we have been using version 1.62)](http://www.lcdf.org/gifsicle/)
 * [IrfanView, a fast graphic viewer, converter, etc. for Windows](http://www.irfanview.com/)
 
-## [Back to Tutorial Main Menu](https://github.com/kreft/iDynoMiCS/wiki/iDynomics-Tutorial) ##
+### [Back to Tutorial Main Menu](https://github.com/kreft/iDynoMiCS/wiki/iDynomics-Tutorial) ###
