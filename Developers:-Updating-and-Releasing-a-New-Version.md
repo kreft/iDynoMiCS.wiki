@@ -1,6 +1,14 @@
 **This page is only relevant to those developing iDynomics who are responsible for releasing a new stable version of the software.**#
 
-This page is currently in development
+We have made iDynoMiCS available in two ways:
+1. The github - making the 'bleeding edge' code available
+2. Via 'stable releases' - packages that we release every so often containing fixes and improvements that had already been uploaded to github.
+
+This page focuses on how the update procedure, and how a new stable release should be introduced.
+
+When a new stable release is required.
+
+* Log in to Github, and navigate to the iDynoMiCS repository. On the top left there is a 'zip' button. Press that to compress the repository into a new stable release.
 
 
 * The simulator checks whether it is the latest version of the software by comparing the current version number (specified in Idynomics.java, parameter version_number) against a version number in a html file in the online repository. This check is performed using methods in the Check_Release_Status class within the soft_update package. The file containing the version number of the latest release is called version.html. and is on the Kreft group website in the iDynomics folder. This contains a line in the format: _[version]version_num[/version]_. The first step is to increment this version number, and reupload the version.html file.
