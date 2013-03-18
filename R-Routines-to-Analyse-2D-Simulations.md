@@ -4,10 +4,14 @@ A number of general routines for visualisation and post-processing have been wri
 
 The R scripts read in the data from the csv files rather than XML files as the Matlab scripts do, therefore some of the information is harder to obtain and at the moment has to be supplied by hand. First, the simulation time information is lost and will have to be calculated manually. Second, many of the plots use the number of the output file in a sorted list of output files rather than the iteration number coded in the file name. This means manual transformation is needed (e.g. if there were three output files, agent_State(0).csv, agent_State(20).csv and agent_State(40).csv, the data in these for species abundance would be plotted as 1,2,3). Third, the names of the species and bulks are not read in from the CSV files and must be manually converted to and from the identification number.
 
+### Reading in Simulation Data
+
 The first functions read in the data. These are **readStates('path_to_csv_files')** and **readEnv('path_to_env_csv_files')**, which will read in all the agent_State and env_State files in the folder given by path (by default, this is “.”, i.e. the current working directory), and output them as a matrix of lists.
 Examples: 
 aStates<- readStates()
 eStates<- readEnv('~/Results/2010')
+
+### Graphing and Analysis Using R
 
 The following functions can then utilise this data:
 
