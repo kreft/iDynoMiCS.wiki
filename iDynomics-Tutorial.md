@@ -1,4 +1,4 @@
-### Introduction
+## Introduction ##
 
 The iDynoMiCS software simulates the growth of microbial communities. iDynoMiCS is written in Java, and uses XML protocol files that allow one to specify easily many different types of simulations. iDynoMiCS writes plain-text XML files as output, and these may be processed using any number of software tools (though we provide some general post-processing routines that run in Matlab and R). In addition to XML files, iDynoMiCS also writes files for POV-Ray, which is used to render 3-D images of the simulation. A ‘default’ installation of iDynoMiCS will require the following software:
 * [A Java Virtual Machine](http://www.java.com/en/download/index.jsp): for running simulations
@@ -11,12 +11,12 @@ In practice, only the first is truly required to run iDynoMiCS, though interpret
 
 This tutorial describes the installation of the required software and how to run simulations. We will describe how to specify simulations using the XML protocol files, and will provide a brief introduction into post-processing simulation results using Matlab. This tutorial may have been constructed using Microsoft Windows, yet like any Java program, iDynoMiCS also runs on other operating systems including MacOS X and Linux. There are also Matlab, POV-Ray and Eclipse versions for those operating systems.
 
-### Tutorial Sections 
+## Tutorial Sections  ##
 
-1. [Required Installations](https://github.com/kreft/iDynoMiCS/wiki/Required-&-Optional-Software)
-1. [Running a Simulation in iDynoMiCS](https://github.com/kreft/iDynoMiCS/wiki/Running-a-Simulation)
-1. [Protocol Files](https://github.com/kreft/iDynoMiCS/wiki/Protocol-Files)
-1. [Result Files](https://github.com/kreft/iDynoMiCS/wiki/Result-Files)
-1. [Matlab Routines to Analyse 2D Simulations](https://github.com/kreft/iDynoMiCS/wiki/Suite-of-Matlab-Routines-to-Analyse-2D-Simulations)
-1. [Converting XML Output into Plain Columns of Numbers](https://github.com/kreft/iDynoMiCS/wiki/Converting-XML-output-into-plain-columns-of-numbers)
-1. [R Routines to Analyse 2D Simulations](https://github.com/kreft/iDynoMiCS/wiki/R-Routines-to-Analyse-2D-Simulations)
+1. ### [Required Installations](https://github.com/kreft/iDynoMiCS/wiki/Required-&-Optional-Software) ###
+1. ### [Running a Simulation in iDynoMiCS](https://github.com/kreft/iDynoMiCS/wiki/Running-a-Simulation) ###
+1. ### [Protocol Files](https://github.com/kreft/iDynoMiCS/wiki/Protocol-Files) ###
+1. ### [Result Files](https://github.com/kreft/iDynoMiCS/wiki/Result-Files) ###
+1. ### [Matlab Routines to Analyse 2D Simulations](https://github.com/kreft/iDynoMiCS/wiki/Suite-of-Matlab-Routines-to-Analyse-2D-Simulations) ###
+1. ### [Converting XML Output into Plain Columns of Numbers](https://github.com/kreft/iDynoMiCS/wiki/Converting-XML-output-into-plain-columns-of-numbers) ###
+1. ### [R Routines to Analyse 2D Simulations](https://github.com/kreft/iDynoMiCS/wiki/R-Routines-to-Analyse-2D-Simulations) ###
