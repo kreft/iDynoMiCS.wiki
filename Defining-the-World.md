@@ -5,8 +5,8 @@ The **world** mark-up collects the description of all bulks and computation doma
 Only one **world** may be defined, but this **world** may contain several **bulk** compartments and **computationDomain** domains, each with a different name. Though when simulating a **chemostat** scenario, the name of the bulk MUST be "chemostat" regardless of the corresponding **computationDomain** name.
 
 The Bulk and Computational Domain compartments are described in more detail in these sections. Make sure you are familiar with these before continuing:
-* The **Bulk** Compartments
-* The **Computational Domain**
+* [The **Bulk** Compartments](https://github.com/kreft/iDynoMiCS/wiki/The-Bulk-Compartments)
+* [The **Computational Domain**](https://github.com/kreft/iDynoMiCS/wiki/The-Computational-Domain)
 
 ***
 ### [Back to Protocol Files](https://github.com/kreft/iDynoMiCS/wiki/Protocol-Files) ###
