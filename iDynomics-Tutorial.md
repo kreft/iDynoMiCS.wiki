@@ -17,6 +17,6 @@ This tutorial describes the installation of the required software and how to run
 1. [Running a Simulation in iDynoMiCS](https://github.com/kreft/iDynoMiCS/wiki/Running-a-Simulation)
 1. Protocol Files
 1. Result Files
-1. Matlab Routines to Analyse 2D Simulations
+1. [Matlab Routines to Analyse 2D Simulations](https://github.com/kreft/iDynoMiCS/wiki/Suite-of-Matlab-Routines-to-Analyse-2D-Simulations)
 1. [Converting XML Output into Plain Columns of Numbers](https://github.com/kreft/iDynoMiCS/wiki/Converting-XML-output-into-plain-columns-of-numbers)
 1. [R Routines to Analyse 2D Simulations](https://github.com/kreft/iDynoMiCS/wiki/R-Routines-to-Analyse-2D-Simulations)
