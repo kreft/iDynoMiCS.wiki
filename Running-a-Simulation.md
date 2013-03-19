@@ -12,7 +12,9 @@ There are two (main) ways to run iDynoMiCS simulations, depending on whether you
 
 * ### [Run using the Eclipse Environment](https://github.com/kreft/iDynoMiCS/wiki/iDynoMiCS-using-Eclipse) ###
 
+## Queuing and Running Multiple Different Simulations ##
+
+Multiple simulations are used either to produce replicate simulations (so using the same protocol file but a different random number seed) or to produce a set of different simulations started with different protocol files, e.g. in order to sweep parameters. In this case it can be useful to specify several simulations to run one after another. To do this, merely collect all the relevant protocol files into one directory, and when choosing a protocol file in the file browser select that directory of interest rather than a particular file. Then all simulations inside this directory will be run one after the other. Remember the advice given at the beginning of this section about random.state files: simulations run in sequence will be started with a different random number state, rather than the same random number state that the simulations would be started with if they were started independently.
+
 ***
 ### [Back to Tutorial Main Menu](https://github.com/kreft/iDynoMiCS/wiki/iDynomics-Tutorial) ###
-
-
