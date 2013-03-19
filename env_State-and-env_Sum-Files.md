@@ -2,7 +2,7 @@
 
 The env_State files contain a description of the concentration grid (2D or 3D) for different simulation components that are represented on a grid, including: each solute, the current rate of each reaction, the total biomass in each grid element, and a measure of the total biomass in the system. Also included in the output files are the mean, standard deviation, and maximum thickness of the biofilm/liquid interface.
 
-![Env_State File](http://www.kieranalden.info/update/env_State.jpg)
+![Env_State File](http://www.biosciences-labs.bham.ac.uk/kreftlab/idynomics/tutorial_images/env_State.jpg)
 
 The units for each concentration are included in the **unit** attribute. The values within each **solute** mark-up describe the 1D array of _K_-values for each _I_ and _J_ index. In general, you do not have to work with these files directly because there are Matlab routines pre-made for reading these values in.
 
@@ -18,7 +18,7 @@ This routine will create plots displaying the concentration for each solute, the
 
 The env_Sum files are similar to the env_State files, but contain information about the solute concentrations in the different bulk compartments:
 
-![Env_State File](http://www.kieranalden.info/update/env_Sum.jpg)
+![Env_State File](http://www.biosciences-labs.bham.ac.uk/kreftlab/idynomics/tutorial_images/env_Sum.jpg)
 
 For each **bulk** mark-up, there are **solute** and **uptake_rate** mark-ups describing the concentration and rate of change for each solute in that bulk.
 
