@@ -13,7 +13,7 @@ This tutorial describes the installation of the required software and how to run
 
 ## Tutorial Sections  ##
 
-1. ### [Required Installations](https://github.com/kreft/iDynoMiCS/wiki/Required-&-Optional-Software) ###
+### 1. [Required Installations](https://github.com/kreft/iDynoMiCS/wiki/Required-&-Optional-Software) ###
 1. ### [Running a Simulation in iDynoMiCS](https://github.com/kreft/iDynoMiCS/wiki/Running-a-Simulation) ###
 1. ### [Protocol Files](https://github.com/kreft/iDynoMiCS/wiki/Protocol-Files) ###
 1. ### [Result Files](https://github.com/kreft/iDynoMiCS/wiki/Result-Files) ###
