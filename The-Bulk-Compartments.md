@@ -1,7 +1,6 @@
 A **bulk** is a perfectly mixed liquid compartment of the system, usually with a larger size than the extent of the simulated biofilm domain. For example, in a wastewater reactor the **bulk** would refer to the liquid volume being treated. The **bulk** will usually have a fixed volume, but the volume is not specified here; instead, the definition of the **computationDomain** addresses the **bulk** compartment volume.
 
 ![agent_State](http://www.kieranalden.info/update/bulk.jpg)
-![agent_State](http://www.kieranalden.info/update/bulk2.jpg)
 
 The **isConstant** parameter sets whether the concentration in the **bulk** is assumed to be constant or is affected by the mass balance between the reactions occurring in the biofilm and the feed flow.  The two values for **isConstant** lead to two different **bulk** compartment behaviours:
 * When **isConstant** is set to _true_, the concentration of each solute in the **bulk** will not vary in time, and will remain at its initial concentration (**Sbulk**, described below) for the entire simulation.
