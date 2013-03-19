@@ -1,6 +1,6 @@
 The **world** mark-up collects the description of all bulks and computation domains defined in the simulation.
 
-![World Markup](http://www.kieranalden.info/update/world_Markup.jpg)
+![World Markup](http://www.biosciences-labs.bham.ac.uk/kreftlab/idynomics/tutorial_images/world_Markup.jpg)
 
 Only one **world** may be defined, but this **world** may contain several **bulk** compartments and **computationDomain** domains, each with a different name. Though when simulating a **chemostat** scenario, the name of the bulk MUST be "chemostat" regardless of the corresponding **computationDomain** name.
 
