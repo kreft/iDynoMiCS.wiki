@@ -10,6 +10,9 @@ There are two (main) ways to run iDynoMiCS simulations, depending on whether you
 
 * ### [Run using the RunIdyno.py File](https://github.com/kreft/iDynoMiCS/wiki/iDynoMiCS-using-RunIdyno.py) ###
 
-* ### Run using the Eclipse Environment ###
+* ### [Run using the Eclipse Environment](https://github.com/kreft/iDynoMiCS/wiki/iDynoMiCS-using-Eclipse) ###
+
+***
+### [Back to Tutorial Main Menu](https://github.com/kreft/iDynoMiCS/wiki/iDynomics-Tutorial) ###
 
 
