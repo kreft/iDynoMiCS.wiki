@@ -10,7 +10,7 @@ The simulation should start, printing output into the command window until the s
 
 Simulation results for protocols located in the _**iDynoMiCS\protocol**_ directory are by default stored in _**iDynoMiCS\results**_, and this directory will recreate the directory structure of the _**protocol**_ directory. 
 
-![Matlab](http://www.kieranalden.info/update/using_runIDyno.jpg)
+![iDynoPY](http://www.biosciences-labs.bham.ac.uk/kreftlab/idynomics/tutorial_images/using_runIDyno.jpg)
 
 ### Replicate Simulations using RunIdyno.py ###
 
