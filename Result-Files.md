@@ -4,9 +4,9 @@ In addition to the numerical description, a .pov file describing a picture of th
 
 We now describe the output files in a little more detail.
 
-### * agent_State and agent_Sum Files ###
-* ### env_State and env_Sum Files ###
-* ### POV_Ray Files ###
+* ### [agent_State and agent_Sum Files] ###
+* ### [env_State and env_Sum Files] ###
+* ### [POV_Ray Files] ###
 
 ***
 ### [Back to Tutorial Main Menu](https://github.com/kreft/iDynoMiCS/wiki/iDynomics-Tutorial) ###
