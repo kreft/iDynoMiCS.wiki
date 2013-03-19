@@ -8,11 +8,11 @@ Now we need to create a new Java project based on the iDynoMiCS source code. To 
 
 There are other sections of this wiki that detail how to contribute to the development of iDynomics by making code changes within Eclipse and uploading these to the iDynomics repository. We don't cover this explicitly in the tutorial, but check out the other sections of the wiki for information on how to do this.
 
-![Eclipse](http://www.kieranalden.info/update/eclipse1.jpg)
+![Eclipse](http://www.biosciences-labs.bham.ac.uk/kreftlab/idynomics/tutorial_images/eclipse1.jpg)
 
 There is one additional setting to change in order to make use of Eclipse friendlier. From the _**Package Explorer**_ perspective on the left, click on the small downward arrow (called the _**View**_ Menu, shown in a red circle on the next figure) and choose _**Package Presentation -> Hierarchical**_. Then on the left side of the screen you have a browser to navigate easily through the packages, and on the right side you can find an outline which summarizes all the methods of the current class.
 
-![Eclipse](http://www.kieranalden.info/update/eclipse2.jpg)
+![Eclipse](http://www.biosciences-labs.bham.ac.uk/kreftlab/idynomics/tutorial_images/eclipse2.jpg)
 
 ***
 ### [Back to Required & Optional Software](https://github.com/kreft/iDynoMiCS/wiki/Required-&-Optional-Software) ###
