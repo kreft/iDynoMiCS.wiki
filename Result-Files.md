@@ -16,7 +16,7 @@ In addition to the numerical description, a .pov file describing a picture of th
 
 We now describe the output files in a little more detail.
 
-* ### [agent_State and agent_Sum Files](https://github.com/kreft/iDynoMiCS/wiki/agent_State-and-agent_Sum-Files) ###
+* [agent_State and agent_Sum Files](https://github.com/kreft/iDynoMiCS/wiki/agent_State-and-agent_Sum-Files)
 * [env_State and env_Sum Files](https://github.com/kreft/iDynoMiCS/wiki/env_State-and-env_Sum-Files)
 * [POV_Ray Files](https://github.com/kreft/iDynoMiCS/wiki/POV-Ray-Result-Files)
 
