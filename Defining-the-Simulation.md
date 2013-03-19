@@ -1,6 +1,6 @@
 The **simulator** mark-up defines the parameters controlling the overall simulation.
 
-![agent_State](http://www.kieranalden.info/update/defining_Simulation.jpg)
+![defineSim](http://www.biosciences-labs.bham.ac.uk/kreftlab/idynomics/tutorial_images/defining_Simulation.jpg)
 
 The **quietMode** parameter allows the user to suppress output to the log file in order to save storage space and make simulations run a little faster. We recommend that this be used only once preliminary tests have been performed and the user is confident that their protocol is correct.
 
