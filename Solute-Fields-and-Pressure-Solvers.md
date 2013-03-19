@@ -1,6 +1,6 @@
 In iDynoMiCS simulations, it is assumed that the solute fields are always in steady-state with respect to biomass growth because solute consumption/production and diffusion occur very fast (on the order of seconds) compared to growth of biomass (which occurs on the order of hours to days). Therefore, at each time step it is possible to compute the steady-state solute profile within the computation domain. iDynoMiCS allows one to use different solvers to compute these fields, but by default uses an iterative multi-grid method. In the protocol file, a **solver** mark-up defines parameters for the solver.
 
-![solver_markup](http://www.kieranalden.info/update/solvers1.jpg)
+![solver_markup](http://www.biosciences-labs.bham.ac.uk/kreftlab/idynomics/tutorial_images/solvers1.jpg)
 
 In this mark-up, you must specify the type of solver to use (via the **class** attribute), a name for the solver (the **name** attribute) and the computation domain in which the solver is being used (the **domain** attribute). Other parameters are particular to the solver being used.
 
@@ -10,13 +10,13 @@ After defining solver parameters, you must also specify the reactions that will 
 
 In addition to using a solver for computing the solute fields, iDynoMiCS uses a similar method to compute the pressure field that was defined similar to the solutes; this is done using the following mark-up:
 
-![solver_markup](http://www.kieranalden.info/update/solvers2.jpg)
+![solver_markup](http://www.biosciences-labs.bham.ac.uk/kreftlab/idynomics/tutorial_images/solvers2.jpg)
 
 Note that there is only one parameter (**active**), as the pressure solver includes by design all reactions affecting biomass components. If you do not include the pressure field, this section may be removed.
 
 To simulate bacteria growth in a chemostat we use the solver class **Solver_chemostat**, for which two parameters can be set in the protocol file: **rtol** stands for the relative tolerance of the calculated error and **hmax** is maximum internal step of the solver. Further details can be found in the class documentation, but in general it is not necessary to change the default values. 
 
-![solver_markup](http://www.kieranalden.info/update/solvers3.jpg)
+![solver_markup](http://www.biosciences-labs.bham.ac.uk/kreftlab/idynomics/tutorial_images/solvers3.jpg)
 
 ***
 ### [Back to Protocol Files](https://github.com/kreft/iDynoMiCS/wiki/Protocol-Files) ###
