@@ -2,13 +2,13 @@
 
 The **agent_State** files describe all the agents, sorted by species. The information included in the agent description depends on the species class (e.g. **Bacterium**, **ParticulateEPS**, etc.). A species mark-up provides the list of descriptors in the attribute **header**, followed by an array where each line represents a different agent and each column a different agent property.
 
-![agent_State](http://www.kieranalden.info/update/agent_State.jpg)
+![agent_State](http://www.biosciences-labs.bham.ac.uk/kreftlab/idynomics/tutorial_images/agent_State.jpg)
 
 ## agent_Sum Files ##
 
 The **agent_Sum** files are similar, but contain information about each species as a whole rather than information about each individual agent:
 
-![agent_Sum](http://www.kieranalden.info/update/agent_Sum.jpg)
+![agent_Sum](http://www.biosciences-labs.bham.ac.uk/kreftlab/idynomics/tutorial_images/agent_Sum.jpg)
 
 ## Processing these Files in Matlab ##
 
