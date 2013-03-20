@@ -22,4 +22,4 @@ The final entry in the **species** mark-up is the **initArea** mark-up. The prev
 
 
 ***
-### [Back to Specifiying Species](https://github.com/kreft/iDynoMiCS/wiki/Specifying-Species) ###
+### [Back to Specifiying Species](https://github.com/kreft/iDynoMiCS/wiki/Species) ###
