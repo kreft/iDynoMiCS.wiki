@@ -1,4 +1,4 @@
-## Introduction ##
+## 5. Suite of Matlab Routines to Analyse 2D Simulations ##
 
 In addition to the general routines for reading in and visualizing output from simulations, iDynoMiCS includes a basic set of routines useful for post-processing 2D simulations in particular. These routines are located in the _**iDynoMiCS\results_analysis_matlab\routines_2d**_ directory. The following routines are available for you to examine simulation outputs.
 
