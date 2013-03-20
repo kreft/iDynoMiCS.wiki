@@ -1,16 +1,19 @@
-iDynoMiCS uses plain-text XML files in order to define the simulation to run; these files are called protocol files. In a protocol file, an XML mark-up is used to define the simulation parameters, including details such as run time, simulated solutes, simulated agents, and included reactions. In this section we describe how this mark-up is used. The overall simulation information is contained within the <idynomics> and </idynomics> opening and closing tags, and comments are specified with the following syntax: <!-- this is a comment -->.
+## 3. Protocol Files
+
+iDynoMiCS uses plain-text XML files in order to define the simulation to run; these files are called protocol files. In a protocol file, an XML mark-up is used to define the simulation parameters, including details such as run time, simulated solutes, simulated agents, and included reactions. In this section we describe how this mark-up is used. The overall simulation information is contained within the `<idynomics>` and `</idynomics>` opening and closing tags, and comments are specified with the following syntax: `<!-- this is a comment -->`.
 
 We will go through each part of an example protocol file and explain what each part of the mark-up does. For more example protocol files useful as templates when defining your own simulations, look in the _**iDynoMiCS\protocol**_ directory. The included _**example_2D.xml**_ and _**example_3D.xml**_ files are also useful references in creating your own protocol files because they include extensive documentation of each part of the file. Note also in those files that many user-definable labels are prefixed with _**My**_ so that it is clear which labels are reserved and which are free; we follow that convention in this tutorial.
 
 This is a large section of the tutorial and is split into the following sections. We suggest you work through each in order:
-### 1. [Defining the Simulation](https://github.com/kreft/iDynoMiCS/wiki/Defining-the-Simulation)
-### 2. [Starting from Previous State Files](https://github.com/kreft/iDynoMiCS/wiki/Starting-from-Previous-State-Files)
-### 3. [Defining Solutes and Particle Types](https://github.com/kreft/iDynoMiCS/wiki/Defining-Solutes-and-Particle-Types)
-### 4. [Defining the World](https://github.com/kreft/iDynoMiCS/wiki/Defining-the-World)
-### 5. [Specifying Reactions](https://github.com/kreft/iDynoMiCS/wiki/Specifying-Reactions)
-### 6. [Setting up the Solute Fields and Pressure Solvers](https://github.com/kreft/iDynoMiCS/wiki/Solute-Fields-and-Pressure-Solvers)
-### 7. [Setting up the agentGrid](https://github.com/kreft/iDynoMiCS/wiki/Setting-up-the-agentGrid)
-### 8. [Specifying Species](https://github.com/kreft/iDynoMiCS/wiki/Specifying-Species)
+
+### A. [Defining the Simulation](https://github.com/kreft/iDynoMiCS/wiki/Defining-the-Simulation)
+### B. [Starting from Previous State Files](https://github.com/kreft/iDynoMiCS/wiki/Starting-from-Previous-State-Files)
+### C. [Defining Solutes and Particle Types](https://github.com/kreft/iDynoMiCS/wiki/Defining-Solutes-and-Particle-Types)
+### D. [Defining the World](https://github.com/kreft/iDynoMiCS/wiki/Defining-the-World)
+### E. [Specifying Reactions](https://github.com/kreft/iDynoMiCS/wiki/Specifying-Reactions)
+### F. [Setting up the Solute Fields and Pressure Solvers](https://github.com/kreft/iDynoMiCS/wiki/Solute-Fields-and-Pressure-Solvers)
+### G. [Setting up the agentGrid](https://github.com/kreft/iDynoMiCS/wiki/Setting-up-the-agentGrid)
+### H. [Specifying Species](https://github.com/kreft/iDynoMiCS/wiki/Specifying-Species)
 
 ***
 ### [Back to Tutorial Main Menu](https://github.com/kreft/iDynoMiCS/wiki/iDynomics-Tutorial) ###
