@@ -1,4 +1,4 @@
-## [Matlab](http://www.mathworks.co.uk/products/matlab/) ##
+## [D. Matlab](http://www.mathworks.co.uk/products/matlab/) ##
 
 The Matlab software requires a software license, though many universities have a site-license allowing use on your own computer; check with your IT department regarding Matlab availability. If you do not have access to Matlab, you may consider the open-source software [Octave](http://www.gnu.org/software/octave/) as an alternative.
 
