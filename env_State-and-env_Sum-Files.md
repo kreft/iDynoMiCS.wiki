@@ -9,10 +9,12 @@ The env_State files contain a description of the concentration grid (2D or 3D) f
 The units for each concentration are included in the **unit** attribute. The values within each **solute** mark-up describe the 1D array of _K_-values for each _I_ and _J_ index. In general, you do not have to work with these files directly because there are Matlab routines pre-made for reading these values in.
 
 To load the solute grids into Matlab, you may follow the same procedure as for the agents, but instead use the following function:
-**s = loadSolute(nFile,true);**
+
+`s = loadSolute(nFile,true)`
 
 As before, the variable s is an array of structures, with the **name**, **resolution**, and **data** fields. A routine to display the solutes is also available: 
-**displaySolute(s);**
+
+`displaySolute(s)`
 
 This routine will create plots displaying the concentration for each solute, the reaction rates, and the biomass amounts. If the grids represent 3D simulations, two 2D plots will be created, one averaging the y-direction, the other one averaging the z-direction. In addition, another plot displaying the profile along the x-direction is created.
 
