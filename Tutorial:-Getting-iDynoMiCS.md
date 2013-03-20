@@ -1,4 +1,4 @@
-## [B. The Latest Release of iDynomics](https://github.com/kreft/iDynoMiCS/wiki/Downloading-the-code-to-run-iDynomics) ##
+## [1(B). The Latest Release of iDynomics](https://github.com/kreft/iDynoMiCS/wiki/Downloading-the-code-to-run-iDynomics) ##
 
 The iDynoMiCS code can be accessed in two different ways.
 
