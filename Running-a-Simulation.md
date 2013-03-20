@@ -8,9 +8,9 @@ At the end of each simulation the state of the random number generator (describe
 
 There are two (main) ways to run iDynoMiCS simulations, depending on whether you want to use the Eclipse environment or not. We will show how to run iDynoMiCS using both methods:
 
-* ### [Run using the RunIdyno.py File](https://github.com/kreft/iDynoMiCS/wiki/RunIdyno.py) ###
+* ### [A. Run using the RunIdyno.py File](https://github.com/kreft/iDynoMiCS/wiki/RunIdyno.py) ###
 
-* ### [Run using the Eclipse Environment](https://github.com/kreft/iDynoMiCS/wiki/iDynoMiCS-using-Eclipse) ###
+* ### [B. Run using the Eclipse Environment](https://github.com/kreft/iDynoMiCS/wiki/iDynoMiCS-using-Eclipse) ###
 
 ### Queuing and Running Multiple Different Simulations ###
 
