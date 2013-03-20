@@ -17,7 +17,7 @@ After being written, each result file is also copied to a zip archive kept for e
 
 In addition to the numerical description, a .pov file describing a picture of the agents in the biofilm is also written. This file can be processed using the POV-Ray software.
 
-We now describe the output files in a little more detail.
+We now describe the output files in a little more detail over the next few pages. If you are reading the PDF version of this tutorial on screen, clicking on the section will take you to the relevant page on the iDynoMiCS wiki on github. The information in this document is however the same as that found on the wiki.
 
 ### A. [agent_State and agent_Sum Files](https://github.com/kreft/iDynoMiCS/wiki/agent_State-and-agent_Sum-Files)
 ### B. [env_State and env_Sum Files](https://github.com/kreft/iDynoMiCS/wiki/env_State-and-env_Sum-Files)
