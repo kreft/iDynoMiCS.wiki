@@ -17,6 +17,7 @@ iDynomics requires the following software and toolkits. Read through the detail 
 ## Optional Software
 
 Also, you could use the following:
+
 * [R for statistical computing (we have been using version 2.16)](http://www.r-project.org/)
 
 * [SciTE, a text editor (good for xml, java, etc.)](http://www.scintilla.org/SciTEDownload.html)
