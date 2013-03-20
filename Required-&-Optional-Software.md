@@ -1,4 +1,4 @@
-## Required Software for Running iDynoMiCS ##
+## 1. Required Software for Running iDynoMiCS ##
 
 iDynomics requires the following software and toolkits. Read through the detail on each and then return to this page.
 
@@ -13,6 +13,8 @@ iDynomics requires the following software and toolkits. Read through the detail 
 * ### [Eclipse Classic SDK](https://github.com/kreft/iDynoMiCS/wiki/Eclipse) ###
 
 * ### [ImageMagick for modifying and converting output images and movies (used by some Matlab scripts)](https://github.com/kreft/iDynoMiCS/wiki/ImageMagick) ###
+
+
 
 ## Optional Software
 
