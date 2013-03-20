@@ -1,3 +1,5 @@
+## 3(F): Specifying Solute Fields and Pressure Solvers
+
 In iDynoMiCS simulations, it is assumed that the solute fields are always in steady-state with respect to biomass growth because solute consumption/production and diffusion occur very fast (on the order of seconds) compared to growth of biomass (which occurs on the order of hours to days). Therefore, at each time step it is possible to compute the steady-state solute profile within the computation domain. iDynoMiCS allows one to use different solvers to compute these fields, but by default uses an iterative multi-grid method. In the protocol file, a **solver** mark-up defines parameters for the solver.
 
 ![solver_markup](http://www.biosciences-labs.bham.ac.uk/kreftlab/idynomics/tutorial_images/solvers1.jpg)
