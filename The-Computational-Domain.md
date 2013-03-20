@@ -1,3 +1,5 @@
+## 3(D) Defining the World: The Computational Domain
+
 Following definition of all **bulk** compartments, the **computationDomain** is defined.
 
 ![comp_domain1](http://www.biosciences-labs.bham.ac.uk/kreftlab/idynomics/tutorial_images/comp_Domain1.jpg)
