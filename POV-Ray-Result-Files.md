@@ -1,4 +1,6 @@
-## Render Files to Create Images ##
+## 5(C): POV-Ray Files
+
+### Render Files to Create Images
 
 The .pov files written by iDynoMiCS may be rendered into images individually by right-clicking on the file in an explorer window and selecting the _**Render**_ command. (That this command is available of course requires that POV-Ray was installed correctly.) You may render multiple files sequentially in the same manner simply by selecting more than one command before selecting _**Render**_.
 
@@ -9,7 +11,7 @@ _**createPics(‘all’);**_
 
 Passing in the _**all**_ argument will render images for all .pov files in the current directory, and if none are present will first unzip the _**povray.zip**_ file to create the files. This routine will also accept _**last**_ or a number in order to render the last iterate or a particular iterate, respectively.
 
-## Making Movies from Output Files ##
+### Making Movies from Output Files
 
 To make a movie from the .pov files, use the createMovie routine. For example, use the following command:
 _**createMovie(‘myMovie.gif’);**_
@@ -20,7 +22,7 @@ _**createMovie(‘myMovie.gif’, ‘true’);**_
 This routine will produce movie file formats ending in _**.gif**_, _**.avi**_, and _**.mpg**_. To produce a different output format simply change the name passed into the routine, for example:
 _**createMovie(‘myMovie.avi’);**_
 
-## Customising Images ##
+### Customising Images
 
 If a simulation has been run and you would like to change the color of one or more species in the POV-Ray files (for example if you mistakenly set two species to be the same color), you may edit the _**sceneheader.inc**_ file and change the RGB components of the colors declared for each species.
 
