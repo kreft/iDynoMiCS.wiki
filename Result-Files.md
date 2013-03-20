@@ -1,6 +1,9 @@
+## 4. Result Files
+
 During the course of a simulation, iDynoMiCS will save output files describing the current solute fields and agent states. These output files will be written at the interval specified by the **outputPeriod** parameter in the simulator mark-up. 
 
 After each output period, six different XML files are written: 
+
 * agent_State(nFile).xml
 * agent_Sum(nFile).xml
 * agent_StateDeath(nFile).xml
@@ -16,9 +19,9 @@ In addition to the numerical description, a .pov file describing a picture of th
 
 We now describe the output files in a little more detail.
 
-### 1. [agent_State and agent_Sum Files](https://github.com/kreft/iDynoMiCS/wiki/agent_State-and-agent_Sum-Files)
-### 2. [env_State and env_Sum Files](https://github.com/kreft/iDynoMiCS/wiki/env_State-and-env_Sum-Files)
-### 3. [POV_Ray Files](https://github.com/kreft/iDynoMiCS/wiki/POV-Ray-Result-Files)
+### A. [agent_State and agent_Sum Files](https://github.com/kreft/iDynoMiCS/wiki/agent_State-and-agent_Sum-Files)
+### B. [env_State and env_Sum Files](https://github.com/kreft/iDynoMiCS/wiki/env_State-and-env_Sum-Files)
+### C. [POV_Ray Files](https://github.com/kreft/iDynoMiCS/wiki/POV-Ray-Result-Files)
 
 ***
 ### [Back to Tutorial Main Menu](https://github.com/kreft/iDynoMiCS/wiki/iDynomics-Tutorial) ###
