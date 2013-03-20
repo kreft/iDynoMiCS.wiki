@@ -1,6 +1,7 @@
 ## Introduction ##
 
 The iDynoMiCS software simulates the growth of microbial communities. iDynoMiCS is written in Java, and uses XML protocol files that allow one to specify easily many different types of simulations. iDynoMiCS writes plain-text XML files as output, and these may be processed using any number of software tools (though we provide some general post-processing routines that run in Matlab and R). In addition to XML files, iDynoMiCS also writes files for POV-Ray, which is used to render 3-D images of the simulation. A ‘default’ installation of iDynoMiCS will require the following software:
+
 * [A Java Virtual Machine](http://www.java.com/en/download/index.jsp): for running simulations
 * [Matlab](http://www.mathworks.co.uk/products/matlab/): for post-processing of simulations results
 * [POV-Ray](http://www.povray.org) (and the QuietPOV extension, if desired): for visualizing agent locations
