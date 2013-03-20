@@ -1,3 +1,5 @@
+## 3(D) Defining the World: Bulk Compartments
+
 A **bulk** is a perfectly mixed liquid compartment of the system, usually with a larger size than the extent of the simulated biofilm domain. For example, in a wastewater reactor the **bulk** would refer to the liquid volume being treated. The **bulk** will usually have a fixed volume, but the volume is not specified here; instead, the definition of the **computationDomain** addresses the **bulk** compartment volume.
 
 ![agent_State](http://www.biosciences-labs.bham.ac.uk/kreftlab/idynomics/tutorial_images/bulk.jpg)
