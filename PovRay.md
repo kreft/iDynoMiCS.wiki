@@ -1,4 +1,4 @@
-## [POV-Ray for rendering images (we have been using version 3.6)](http://www.povray.org/download/#binaries) ##
+## [E. POV-Ray for rendering images (we have been using version 3.6)](http://www.povray.org/download/#binaries) ##
 
 Install POV-Ray from the link above. When choosing the installation directory, it will make things easier later if you pick a path easy to write (e.g. C:\idynomics\povray). You can define the rendering settings using .ini files. One example can be seen in the file example_povray.ini that we have included in the "povray_ini_inc_files" folder within the iDynomics download. This example renders images in .png format and sets the width/height of the images to 780 pixels. You can load this file from PovRay, check under the _**Render**_ menu the option **Edit settings/render** and browse to the directory containing the example_povray.ini file. Then choose _**Set but don't Render**_ and PovRay will now use the settings contained in the ini file to render the images.
 
