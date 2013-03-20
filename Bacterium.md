@@ -1,3 +1,5 @@
+## 3(H) Specifying Species: Bacterium
+
 The _Bacterium_ species is the most commonly-used type, and shown here is an example mark-up for a typical _Bacterium_.
 
 ![bacterium](http://www.biosciences-labs.bham.ac.uk/kreftlab/idynomics/tutorial_images/bacterium1.jpg)
