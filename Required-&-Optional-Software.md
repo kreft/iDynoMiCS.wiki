@@ -1,6 +1,6 @@
 ## 1. Required Software for Running iDynoMiCS ##
 
-iDynomics requires the following software and toolkits. Read through the detail on each and then return to this page.
+iDynomics requires the following software and toolkits. The following sections explain each of these in turn.
 
 * ### [Java Platform Development Kit (JDK) for developing, compiling and testing Java programs](https://github.com/kreft/iDynoMiCS/wiki/Getting-Java) ###
 
@@ -20,13 +20,13 @@ iDynomics requires the following software and toolkits. Read through the detail 
 
 Also, you could use the following:
 
-* [R for statistical computing (we have been using version 2.16)](http://www.r-project.org/)
+* ### [R for statistical computing (we have been using version 2.16)](http://www.r-project.org/)
 
-* [SciTE, a text editor (good for xml, java, etc.)](http://www.scintilla.org/SciTEDownload.html)
+* ### [SciTE, a text editor (good for xml, java, etc.)](http://www.scintilla.org/SciTEDownload.html)
 
-* [Gifsicle for creating, cropping, optimizing animated gifs (we have been using version 1.62)](http://www.lcdf.org/gifsicle/)
+* ### [Gifsicle for creating, cropping, optimizing animated gifs (we have been using version 1.62)](http://www.lcdf.org/gifsicle/)
 
-* [IrfanView, a fast graphic viewer, converter, etc. for Windows](http://www.irfanview.com/)
+* ### [IrfanView, a fast graphic viewer, converter, etc. for Windows](http://www.irfanview.com/)
 
 
 
