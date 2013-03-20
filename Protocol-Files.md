@@ -10,10 +10,10 @@ This is a large section of the tutorial and is split into the following sections
 ### B. [Starting from Previous State Files](https://github.com/kreft/iDynoMiCS/wiki/Starting-from-Previous-State-Files)
 ### C. [Defining Solutes and Particle Types](https://github.com/kreft/iDynoMiCS/wiki/Defining-Solutes-and-Particle-Types)
 ### D. [Defining the World](https://github.com/kreft/iDynoMiCS/wiki/Defining-the-World)
-### E. [Specifying Reactions](https://github.com/kreft/iDynoMiCS/wiki/Specifying-Reactions)
+### E. [Specifying Reactions](https://github.com/kreft/iDynoMiCS/wiki/Reactions)
 ### F. [Setting up the Solute Fields and Pressure Solvers](https://github.com/kreft/iDynoMiCS/wiki/Solute-Fields-and-Pressure-Solvers)
-### G. [Setting up the agentGrid](https://github.com/kreft/iDynoMiCS/wiki/Setting-up-the-agentGrid)
-### H. [Specifying Species](https://github.com/kreft/iDynoMiCS/wiki/Specifying-Species)
+### G. [Setting up the agentGrid](https://github.com/kreft/iDynoMiCS/wiki/agentGrid)
+### H. [Specifying Species](https://github.com/kreft/iDynoMiCS/wiki/Species)
 
 ***
 ### [Back to Tutorial Main Menu](https://github.com/kreft/iDynoMiCS/wiki/iDynomics-Tutorial) ###
