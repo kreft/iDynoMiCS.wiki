@@ -1,4 +1,4 @@
-## 2(B): Running iDynoMiCS using RunIdyno.py
+## 2(A): Running iDynoMiCS using RunIdyno.py
 
 Within the provided _**iDynoMiCS**_ directory (also known as a folder) you can find a further directory named _**scripts_to_start_idynomics**_. This directory contains the file _**RunIdyno.py**_, a python script that will launch a simulation from command line. It is the recommended method of launching iDynoMiCS because it is Operating System independent, but does require python to be installed. Two alternate scripts are provided should this be a problem: a “.bat” batch script for Windows and a shell script “.sh” for Linux or Mac. However these are less flexible and general, and the paths to the iDynoMiCS classes have to be edited to match the paths to your installation. Therefore we recommend getting python and running RunIdyno.py.
 
