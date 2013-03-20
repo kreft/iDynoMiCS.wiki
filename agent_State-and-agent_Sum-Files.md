@@ -1,16 +1,18 @@
-## agent_State Files ##
+## 4(A): agent_State and agent_Sum Files
+
+### agent_State Files
 
 The **agent_State** files describe all the agents, sorted by species. The information included in the agent description depends on the species class (e.g. **Bacterium**, **ParticulateEPS**, etc.). A species mark-up provides the list of descriptors in the attribute **header**, followed by an array where each line represents a different agent and each column a different agent property.
 
 ![agent_State](http://www.biosciences-labs.bham.ac.uk/kreftlab/idynomics/tutorial_images/agent_State.jpg)
 
-## agent_Sum Files ##
+### agent_Sum Files ###
 
 The **agent_Sum** files are similar, but contain information about each species as a whole rather than information about each individual agent:
 
 ![agent_Sum](http://www.biosciences-labs.bham.ac.uk/kreftlab/idynomics/tutorial_images/agent_Sum.jpg)
 
-## Processing these Files in Matlab ##
+### Processing these Files in Matlab ###
 
 There are some general Matlab routines provided that allow the result files to be read in for analysis. To use these files, you must first set the Matlab path as described early in this tutorial, and then change your working directory to where the result files are located. Then you may read in a particular agent state using the command:
 
