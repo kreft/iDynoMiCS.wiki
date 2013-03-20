@@ -9,6 +9,7 @@ Only one **world** may be defined, but this **world** may contain several **bulk
 The Bulk and Computational Domain compartments are described in more detail in these sections (Click if you're viewing this on the wiki or turn over if you're reading the PDF). Make sure you are familiar with these before continuing:
 
 * [The **Bulk** Compartments](https://github.com/kreft/iDynoMiCS/wiki/The-Bulk-Compartments)
+
 * [The **Computational Domain**](https://github.com/kreft/iDynoMiCS/wiki/The-Computational-Domain)
 
 ***
