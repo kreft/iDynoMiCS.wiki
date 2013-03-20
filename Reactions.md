@@ -1,3 +1,5 @@
+## 3(E): Specifying Reactions
+
 Reactions in which solutes or biomass are produced or consumed mediate the dynamics of the entire iDynoMiCS simulation. Any reaction may be defined via both stoichiometric and kinetic forms, and both of these representations are used in defining reactions in the protocol file. Consider for example a reaction in which a compound S1 is partially oxidized to produce a solute product S2 and biomass, with 80% of the biomass produced consisting of active biomass (X) and 20% of the biomass produced consisting of extracellular compounds (EPS). Assume also that the kinetic reaction has a Monod-form dependence on S1 and O2, and that solute S2 inhibits the forward reaction via simple inhibition. We may then write the stoichiometric and kinetic equations for this reaction:
 
 ![Reactions1](http://www.biosciences-labs.bham.ac.uk/kreftlab/idynomics/tutorial_images/reactions1.jpg)
