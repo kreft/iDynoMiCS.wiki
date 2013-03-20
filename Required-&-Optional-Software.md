@@ -1,6 +1,6 @@
 ## 1. Required Software for Running iDynoMiCS ##
 
-iDynomics requires the following software and toolkits. The following sections explain each of these in turn.
+iDynomics requires the following software and toolkits. The following sections explain each of these in turn. If you are reading the PDF version of this tutorial on screen, the links take you to the relevant pages on the iDynoMiCS wiki on github.
 
 * ### [A. Java Platform Development Kit (JDK) for developing, compiling and testing Java programs](https://github.com/kreft/iDynoMiCS/wiki/Getting-Java) ###
 
