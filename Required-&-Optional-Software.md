@@ -2,17 +2,19 @@
 
 iDynomics requires the following software and toolkits. The following sections explain each of these in turn.
 
-* ### [Java Platform Development Kit (JDK) for developing, compiling and testing Java programs](https://github.com/kreft/iDynoMiCS/wiki/Getting-Java) ###
+* ### [A. Java Platform Development Kit (JDK) for developing, compiling and testing Java programs](https://github.com/kreft/iDynoMiCS/wiki/Getting-Java) ###
 
-* ### [The Latest Release of iDynomics](https://github.com/kreft/iDynoMiCS/wiki/Tutorial:-Getting-iDynoMiCS) ###
+* ### [B. The Latest Release of iDynomics](https://github.com/kreft/iDynoMiCS/wiki/Tutorial:-Getting-iDynoMiCS) ###
 
-* ### [Matlab](https://github.com/kreft/iDynoMiCS/wiki/Matlab) ###
+* ### [C. ImageMagick for modifying and converting output images and movies (used by some Matlab scripts)](https://github.com/kreft/iDynoMiCS/wiki/ImageMagick) ###
 
-* ### [POV-Ray for rendering images](https://github.com/kreft/iDynoMiCS/wiki/PovRay) ###
+* ### [D. Matlab](https://github.com/kreft/iDynoMiCS/wiki/Matlab) ###
 
-* ### [Eclipse Classic SDK](https://github.com/kreft/iDynoMiCS/wiki/Eclipse) ###
+* ### [E. POV-Ray for rendering images](https://github.com/kreft/iDynoMiCS/wiki/PovRay) ###
 
-* ### [ImageMagick for modifying and converting output images and movies (used by some Matlab scripts)](https://github.com/kreft/iDynoMiCS/wiki/ImageMagick) ###
+* ### [F. Eclipse Classic SDK](https://github.com/kreft/iDynoMiCS/wiki/Eclipse) ###
+
+
 
 
 
