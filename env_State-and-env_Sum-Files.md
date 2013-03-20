@@ -1,4 +1,6 @@
-## env_State Files ##
+## 4(B): env_State and env_Sum Files
+
+### env_State Files
 
 The env_State files contain a description of the concentration grid (2D or 3D) for different simulation components that are represented on a grid, including: each solute, the current rate of each reaction, the total biomass in each grid element, and a measure of the total biomass in the system. Also included in the output files are the mean, standard deviation, and maximum thickness of the biofilm/liquid interface.
 
@@ -14,7 +16,7 @@ As before, the variable s is an array of structures, with the **name**, **resolu
 
 This routine will create plots displaying the concentration for each solute, the reaction rates, and the biomass amounts. If the grids represent 3D simulations, two 2D plots will be created, one averaging the y-direction, the other one averaging the z-direction. In addition, another plot displaying the profile along the x-direction is created.
 
-## env_Sum Files ##
+### env_Sum Files ###
 
 The env_Sum files are similar to the env_State files, but contain information about the solute concentrations in the different bulk compartments:
 
