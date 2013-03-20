@@ -1,4 +1,4 @@
-## 3(H) Specifying Species: ParticulareEPS
+## 3(H) Specifying Species: ParticulateEPS
 
 The final species currently defined in the general iDynoMiCS code is _ParticulateEPS_. This species is composed entirely of the _capsule_ particle type, and includes the parameters common to all species.
 
