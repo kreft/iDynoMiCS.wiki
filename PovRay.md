@@ -8,8 +8,8 @@ NOTE: Some people have reported trouble with using POV-Ray version 3.6 and Quiet
 
 QuietPOV is a GUI Extension for POV-Ray for Windows that allows the user to start and stop renders in POV-Ray from the command-line. As the name suggests, it stops POV-Ray from popping up the POV-Ray window in the foreground upon starting a new render. It is not necessary but makes using POV-Ray more tolerable. To install QuietPOV, run the QuietPOV-install.exe file. Then start POV-Ray from the Start menu, and check under the ‘GUI-Extensions’ menu that QuietPOV is enabled (as shown below). Finally, choose a default resolution to render your images (also shown below) and close POV-Ray. You can still perform your simulations without QuietPOV, recent releases of POV-Ray seem to be missing this GUI extension.
 
-![PovRay1](http://www.biosciences-labs.bham.ac.uk/kreftlab/idynomics/tutorial_images/povray2.jpg)
-![PovRay1](http://www.biosciences-labs.bham.ac.uk/kreftlab/idynomics/tutorial_images/povray3.jpg)
+![PovRay2](http://www.biosciences-labs.bham.ac.uk/kreftlab/idynomics/tutorial_images/povray2.jpg)
+![PovRay3](http://www.biosciences-labs.bham.ac.uk/kreftlab/idynomics/tutorial_images/povray3.jpg)
 
 
 ***
