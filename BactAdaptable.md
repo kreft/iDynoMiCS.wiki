@@ -1,3 +1,5 @@
+## 3(H) Specifying Species: BactAdaptable
+
 The _BactAdaptable_ species derives from the _BactEPS_ species, but adds the ability to change its set of active reactions based on definable conditions. The mechanism for this switching behavior is an ON/OFF state switch, with each state having a particular set of active reactions that are set as inactive when the switch is in the opposite state. You may use local solute concentrations or agent biomass amounts as switch conditions; this example mark-up uses the local oxygen (MyO2) concentration as the switch condition.
 
 ![bactAdaptable](http://www.biosciences-labs.bham.ac.uk/kreftlab/idynomics/tutorial_images/bactAdaptable.jpg)
@@ -11,4 +13,4 @@ The **onCondition** mark-up defines the condition for which the switch will be m
 The **name** attribute must refer to one of the **particle** types defined previously (usually biomass, inert, or capsule), and the mass parameter is specified in femtograms (1 fg = 10-15 g).
 
 ***
-### [Back to Specifiying Species](https://github.com/kreft/iDynoMiCS/wiki/Specifying-Species) ###
+### [Back to Specifiying Species](https://github.com/kreft/iDynoMiCS/wiki/Species) ###
