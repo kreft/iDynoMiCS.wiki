@@ -2,7 +2,7 @@
 
 In addition to the general routines for reading in and visualizing output from simulations, iDynoMiCS includes a basic set of routines useful for post-processing 2D simulations in particular. These routines are located in the _**iDynoMiCS\results_analysis_matlab\routines_2d**_ directory. The following routines are available for you to examine simulation outputs.
 
-## The Routines ##
+### The Routines
 
 **showRunInfo(nFile)**: This routine will print out information about the simulation, including the names of bulk compartments, solutes, agent species, and reactions, and will also print a list of the iterates for which outputs were saved. If nFile is not given, the last iterate is used.
 
@@ -28,7 +28,7 @@ For performance reasons, it is useful to manually unzip the _**agent_Sum.zip**_ 
 
 The above routines are all built using the more base-level routines located in the _**iDynoMiCS\results_analysis_matlab\routines_2d\utilities directory**_. Each file has a short description you may access using the _**help**_ command in Matlab, and if you have additional analyses you would like to carry out these files might be helpful as you construct your own post-processing routines. 
 
-## Further Routines for Extracting Data From Simulation Files ##
+### Further Routines for Extracting Data From Simulation Files 
 
 Of particular note are three routines useful for extracting data from the simulation output files:
 
