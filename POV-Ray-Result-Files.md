@@ -1,4 +1,4 @@
-## 5(C): POV-Ray Files
+## 4(C): POV-Ray Files
 
 ### Render Files to Create Images
 
