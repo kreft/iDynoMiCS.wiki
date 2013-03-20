@@ -4,7 +4,7 @@ iDynoMiCS uses plain-text XML files in order to define the simulation to run; th
 
 We will go through each part of an example protocol file and explain what each part of the mark-up does. For more example protocol files useful as templates when defining your own simulations, look in the _**iDynoMiCS\protocol**_ directory. The included _**example_2D.xml**_ and _**example_3D.xml**_ files are also useful references in creating your own protocol files because they include extensive documentation of each part of the file. Note also in those files that many user-definable labels are prefixed with _**My**_ so that it is clear which labels are reserved and which are free; we follow that convention in this tutorial.
 
-This is a large section of the tutorial and is split into the following sections. We suggest you work through each in order:
+This is a large section of the tutorial and is split into the following sections. We suggest you work through each in order. If you are reading the PDF version of this tutorial on screen, clicking on the section will take you to the relevant page on the iDynoMiCS wiki on github. The information in this document is however the same as that found on the wiki.
 
 ### A. [Defining the Simulation](https://github.com/kreft/iDynoMiCS/wiki/Defining-the-Simulation)
 ### B. [Starting from Previous State Files](https://github.com/kreft/iDynoMiCS/wiki/Starting-from-Previous-State-Files)
