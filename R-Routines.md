@@ -7,8 +7,11 @@ The R scripts read in the data from the csv files rather than XML files as the M
 ### Reading in Simulation Data
 
 The first functions read in the data. These are `readStates('path_to_csv_files')` and `readEnv('path_to_env_csv_files')`, which will read in all the agent_State and env_State files in the folder given by path (by default, this is “.”, i.e. the current working directory), and output them as a matrix of lists.
+
 Examples: 
+
 `aStates<- readStates()`
+
 `eStates<- readEnv('~/Results/2010')`
 
 ### Graphing and Analysis Using R
@@ -20,6 +23,7 @@ The following functions can then utilise this data:
 Examples:
 
 `plotAgents(aStates[1,])`
+
 `plotAgents(0)`
 
 **plotTimeCourseAgents(agent_state_data)**: This will plot the abundance of each species at each iteration. If you pass this no arguments, it will read in all the agent state CSV files in the current folder. Otherwise, it will work with the list of states you pass to it. It will output not only the graph, but also the species abundances, that can be fed into simpsonIndex() as described below.
@@ -27,6 +31,7 @@ Examples:
 Examples:
 
 `abundances <- plotTimeCourseAgents(aStates)`
+
 `abundances <- plotTimeCourseAgents()`
 
 **simpsonIndex(abundance)**. This will plot the diversity of the community at each iteration and return the numbers as well.
@@ -40,6 +45,7 @@ Examples:
 Examples:
 
 `plotTimeCourseAbund(aStates)`
+
 `plotTimeCourseAbund()`
 
 **plotContour(iterate, solute)**: This routine draws a contour graph of the solute concentration field at iteration iterate. Iterate can either be the number of the file you want to read in, or a list object already present, solute should be the numeric ID of the solute you want the contours for.
@@ -47,6 +53,7 @@ Examples:
 Examples:
 
 `ctours <- plotContour(aStates[1,], 1)`
+
 `ctours <- plotContour(0,1)`
 
 **overlay(picture, contours)**: This routine takes an image rendered in POV-Ray and plots the contour data on top. Picture is the path to the image (image must be in jpg format), and contours is the data returned by plotContour().
