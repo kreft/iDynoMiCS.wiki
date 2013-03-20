@@ -1,3 +1,5 @@
+## 3(B): Starting from Previous State Files
+
 The **input** mark-up allows you to use existing state files as the initial condition for a new simulation.
 
 ![Input Markup](http://www.biosciences-labs.bham.ac.uk/kreftlab/idynomics/tutorial_images/input_Markup.jpg)
