@@ -1,4 +1,4 @@
-## [F. Eclipse Classic SDK (we have been using release 3.6)](http://www.eclipse.org/downloads/) ##
+## [1(F). Eclipse Classic SDK (we have been using release 3.6)](http://www.eclipse.org/downloads/) ##
 
 The Eclipse software is really only necessary if you are interested in exploring or further developing the iDynoMiCS source code. Download the newest stable release from the link above and install Eclipse into the directory of your choice (the local directory holding the iDynoMiCS software is fine). At the root of the eclipse directory, there is an executable file called _**eclipse.exe**_ that you will use to launch Eclipse. To create a desktop shortcut for this executable, right-click on the .exe file and choose _**Send to -> Desktop**_. You should also add a shortcut to your Start menu folder for convenience. 
 
