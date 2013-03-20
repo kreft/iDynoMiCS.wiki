@@ -1,3 +1,5 @@
+## 3(G): Setting up the agentGrid
+
 All agents in biofilm simulations are stored and tracked using a grid called the **agentGrid**, which is similar to the grid for the solutes but serves a different purpose unique to agents. There are several parameters that need to be specified for the grid, and this is done with the **agentGrid** mark-up.
 
 ![agent_grid](http://www.biosciences-labs.bham.ac.uk/kreftlab/idynomics/tutorial_images/agentGrid1.jpg)
