@@ -1,3 +1,5 @@
+## 3(A): Defining the Simulation
+
 The **simulator** mark-up defines the parameters controlling the overall simulation.
 
 ![defineSim](http://www.biosciences-labs.bham.ac.uk/kreftlab/idynomics/tutorial_images/defining_Simulation.jpg)
@@ -17,5 +19,7 @@ It is possible to specify a smaller timestep for agent dynamics using the **agen
 The **chemostat** parameter must be set to true when simulating a chemostat scenario. In such simulations, the agents’ positions are ignored and are not changed and all agents have the same growth conditions in order to simulate a well-mixed chemostat.
 
 It may be convenient for the simulation to stop automatically once there is only one microbial species remaining in the system. This is often the case in invasion or competition contests, and so by setting the **invComp** flag to true the user can save time.
+
+
 ***
 ### [Back to Protocol Files](https://github.com/kreft/iDynoMiCS/wiki/Protocol-Files) ###
