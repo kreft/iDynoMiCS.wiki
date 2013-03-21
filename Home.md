@@ -25,3 +25,4 @@ While we make the code available under a GNU GPL type open source licence called
 
 ### Developer Specific Help Pages ###
 - [Updating and Releasing a New Stable Version](https://github.com/kreft/iDynoMiCS/wiki/Developers:-Updating-and-Releasing-a-New-Version)
+- [Producing a PDF Version of the iDynoMiCS Tutorial hosted on this wiki](https://github.com/kreft/iDynoMiCS/wiki/PDF-of-Wiki-Tutorial)
