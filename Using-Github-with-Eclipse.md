@@ -7,6 +7,7 @@ The EGit tool enables you to work with an iDynomics Github repository via Eclips
 * Now open your version of Eclipse. Click Help -> Install New Software. Paste the web address you copied into the _Work With_ box.
 * The box will populate with software options. Tick the box for the "Eclipse Git Team Provider" and install all its sub-packages.
 * If successful Eclipse should ask to be restarted.
+* Set up your credentials (username and email): In Eclipse Click Window -> Preferences -> Team -> Git -> Configuration. We're going to add a new entry. Click New Entry. In the Key, type user.email, with the value being your email address. Add another new entry, with the key user.name, and the value being your name.
 
 ### B: Familiarise yourself with EGit.
 EGit has a good manual and tutorial, and thus there is little point repeating that here. The manual can be accessed both within Eclipse and <a href="http://wiki.eclipse.org/EGit/User_Guide#GitHub_Tutorial">online here</a>. 
