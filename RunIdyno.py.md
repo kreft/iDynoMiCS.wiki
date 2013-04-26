@@ -20,5 +20,9 @@ You can also run replicate simulations using RunIdyno.py. For that simply call t
 
 To those who wish to develop iDynoMiCS, and so may have different versions of the source code saved on their system, we recommend that RunIdyno.py be customised to point to a specific source directory. On line 10, replace _**set_to_source_directory**_ to the location of the desired directory; this can be overridden by calling the command line option --src= followed by an alternate source directory.
 
+### Setting memory allocation using RunIdyno.py ###
+
+By default, RunIdyno.py sets the memory allocated to an iDynoMiCS simulation to be between 300Mb and 1000Mb. Those running a large number of small simulations (less than 1000 agents in each, say) may want to reduce this; those running a large simulation (more than 100000 agents, say) on powerful hardware may want to increase it. The command line options are --Xmin= and --Xmax= followed by an integer (number of megabytes).
+
 ***
 ### [Back to Running a Simulation](https://github.com/kreft/iDynoMiCS/wiki/Running-a-Simulation) ###
