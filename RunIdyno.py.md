@@ -22,6 +22,8 @@ To those who wish to develop iDynoMiCS, and so may have different versions of th
 
 ### Setting memory allocation using RunIdyno.py ###
 
+_This section may be useful if you encounter error messages such as_ `java.lang.OutOfMemoryError`
+
 By default, RunIdyno.py sets the memory allocated to an iDynoMiCS simulation to be between 300Mb and 1000Mb. Those running a large number of small simulations (less than 1000 agents in each, say) may want to reduce this; those running a large simulation (more than 100000 agents, say) on powerful hardware may want to increase it. The command line options are --Xmin= and --Xmax= followed by an integer (number of megabytes).
 
 ***
