@@ -3,7 +3,7 @@ As in any programming, adopting a consistent style makes many things far easier:
 * debugging
 * development
 
-to name a few. iDynoMiCS is predominantly Java-based, and so we try as much as possible to stick to conventional Java style. Useful references include [Oracle](http://www.oracle.com/technetwork/java/codeconvtoc-136057.html)
+to name a few. iDynoMiCS is predominantly Java-based, and so we try as much as possible to stick to conventional Java style. Useful references include [Oracle](http://www.oracle.com/technetwork/java/codeconvtoc-136057.html) and [Eclipse's in-built formatter](http://help.eclipse.org/galileo/index.jsp?topic=/org.eclipse.jdt.doc.user/reference/preferences/java/codestyle/ref-preferences-formatter.htm).
 
 However, occasionally it may make more sense to adapt elements of this style to our particular needs. The relative merits of exact details are of secondary importance - the crucial thing is to be consistent.
 
