@@ -1,4 +1,4 @@
-## 6. Converting XML Output into Plain Columns of Numbers
+## 7. Converting XML Output into Plain Columns of Numbers
 
 iDynoMiCS outputs files in XML form. This is fine for reading data into Matlab, but is difficult to get working with Octave, R, spreadsheets or other software. Thus a program has been written by Chinmay Kanchi in python to convert the XML files into comma-separated values (CSV) text files that can be read by basically any software. 
 
