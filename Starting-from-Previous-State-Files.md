@@ -1,4 +1,4 @@
-## 3(B): Starting from Previous State Files
+## 4(B): Starting from Previous State Files
 
 The **input** mark-up allows you to use existing state files as the initial condition for a new simulation.
 
