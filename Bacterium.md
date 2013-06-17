@@ -23,7 +23,7 @@ The final entry tags in the **species** mark-up create individuals of the define
 ### One-Time Attachment (Traditional iDynoMiCS Attachment Method) ###
 The **number** attribute specifies how many agents of this species are to be created, and the parameter **birthday** specifies the point of the simulation at which they will be introduced (with 0 hours meaning at the start of the simulation). The two **coordinates** parameters specify two opposing corners of the rectilinear region within which the agents will be randomly placed. In 2D simulations, this region is a rectangle and the z value is not read, while in 3D simulations the region is a rectangular prism.
 
-[IMAGE]
+![oneTimeAttach](http://www.biosciences-labs.bham.ac.uk/kreftlab/idynomics/tutorial_images/oneTimeAttach.jpg)
 
 ### Self-Attachment (New to iDynoMiCS Version 1.2) ###
 
@@ -38,7 +38,7 @@ don't need this, these can be set the same.
 
 Note that cell attachment frequencies are measured in cells per hour. The simulator is able to adjust this if your time-step is less than one hour, so don't worry if you are using time-steps that are less than an hour.
 
-[IMAGE]
+![selfAttach](http://www.biosciences-labs.bham.ac.uk/kreftlab/idynomics/tutorial_images/selfAttach.jpg)
 
 
 
