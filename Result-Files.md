@@ -1,4 +1,4 @@
-## 4. Result Files
+## 5. Result Files
 
 During the course of a simulation, iDynoMiCS will save output files describing the current solute fields and agent states. These output files will be written at the interval specified by the **outputPeriod** parameter in the simulator mark-up. 
 
