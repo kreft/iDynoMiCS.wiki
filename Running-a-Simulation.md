@@ -1,4 +1,4 @@
-## 2: Running a Simulation in iDynomics
+## 3: Running a Simulation in iDynomics
 
 The iDynoMiCS package provided has all files located in the directory _**iDynoMiCS**_ and its subdirectories. For those just exploring the use iDynoMiCS, this structure is perfectly adequate; however, we recommend that users who run many iDynoMiCS simulations store their protocol files in an entirely separate directory as simulations will produce GB of data so it is better to separate the code from the simulation output. For example, if you store data on drive “D:”, you could make a directory “D:\eclipse\iDynoMiCS” to keep the source code (within the Eclipse workspace if you are editing the source code with eclipse), and another directory “D:\runs” to put your protocol files so all simulation output will end up in subdirectories of “D:\runs”.
 
