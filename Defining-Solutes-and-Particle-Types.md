@@ -1,4 +1,4 @@
-## 3(C): Defining Solutes and Particle Types
+## 4(C): Defining Solutes and Particle Types
 
 The **solute** mark-ups list and describe all the solute compounds used by the model, along with their molecular diffusivity in water. At this point we do not specify concentration information; that information will be specified in the section for bulk compartments.
 
