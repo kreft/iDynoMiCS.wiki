@@ -4,7 +4,7 @@ iDynoMiCS is under constant development by several different teams working in th
 
 To enable update checking, change the '**checkForReleaseUpdate**' parameter in the Simulator section of the protocol file to _**true**_. Now, when iDynoMiCS starts, it will check whether the version number in the code matches that of the online repository. If not, a panel will be displayed similar to the one below, informing you that a new version is available, and the changes that have been made in the new version.
 
-[IMAGE]
+![updateScreen](http://www.biosciences-labs.bham.ac.uk/kreftlab/idynomics/tutorial_images/updaterScreen.jpg)
 
 You have two choices - to either run the simulation with the current installed version, or to install the latest version. Note that if you do select to install the latest version, the installer will overwrite the version of iDynoMiCS that you are currently running. If this concerns you, it may be good to back-up your current version first.
 
