@@ -1,4 +1,4 @@
-## 3. Protocol Files
+## 4. Protocol Files
 
 iDynoMiCS uses plain-text XML files in order to define the simulation to run; these files are called protocol files. In a protocol file, an XML mark-up is used to define the simulation parameters, including details such as run time, simulated solutes, simulated agents, and included reactions. In this section we describe how this mark-up is used. The overall simulation information is contained within the `<idynomics>` and `</idynomics>` opening and closing tags, and comments are specified with the following syntax: `<!-- this is a comment -->`.
 
