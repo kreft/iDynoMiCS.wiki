@@ -1,4 +1,4 @@
-## 3(A): Defining the Simulation
+## 4(A): Defining the Simulation
 
 The **simulator** mark-up defines the parameters controlling the overall simulation.
 
