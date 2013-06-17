@@ -24,3 +24,4 @@ This tutorial describes the installation of the required software and how to run
 ### 6. [Matlab Routines to Analyse 2D Simulations](https://github.com/kreft/iDynoMiCS/wiki/Matlab-Routines) ###
 ### 7. [Converting XML Output into Plain Columns of Numbers](https://github.com/kreft/iDynoMiCS/wiki/Converting-XML-output) ###
 ### 8. [R Routines to Analyse 2D Simulations](https://github.com/kreft/iDynoMiCS/wiki/R-Routines) ###
+### 9. [Automatic Update of iDynoMiCS](https://github.com/kreft/iDynoMiCS/wiki/Automatic-Update)
