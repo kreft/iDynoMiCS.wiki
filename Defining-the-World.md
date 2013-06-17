@@ -1,4 +1,4 @@
-## 3(D): Defining the World
+## 4(D): Defining the World
 
 The **world** mark-up collects the description of all bulks and computation domains defined in the simulation.
 
