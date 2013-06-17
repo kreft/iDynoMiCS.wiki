@@ -18,6 +18,12 @@ It is possible to specify a smaller timestep for agent dynamics using the **agen
 
 The **chemostat** parameter must be set to true when simulating a chemostat scenario. In such simulations, the agents’ positions are ignored and are not changed and all agents have the same growth conditions in order to simulate a well-mixed chemostat.
 
+The **attachment** parameter (NEW to Version 1.2) determines the method of agent attachment used in the simulation. In previous versions of iDynoMiCS, a specific number of species are created in a specified birth area (all controlled by parameters in the protocol file). From 1.2 onwards, iDynoMiCS can model the injection of species in an additional manner, thus this parameter has been introduced. Now a number of agents (per hour) of the specified species can be introduced on the top of the boundary layer. These agents then perform a 'run and tumble' motion until they (a) attach to the solid surface, (b) attach to forming biofilm, or (c) return to the bulk. This run and tumble motion works by choosing a random angle. The agent moves through the domain in that direction for a certain amount of time until it 'tumbles', or changes direction. This continues until one of the three conditions are met. 
+To specify that this new version of agent attachment is used, the attachment parameter should be set to
+"selfattach" (without the double quotes). To use the traditional method of attachment that has been used in previous versions of iDynoMiCS, this parameter should be set to "onetime", to simulate onetime attachment. **Note that if this parameter is not set, the traditional version of attachment is used by default.**
+
+
+
 It may be convenient for the simulation to stop automatically once there is only one microbial species remaining in the system. This is often the case in invasion or competition contests, and so by setting the **invComp** flag to true the user can save time.
 
 
