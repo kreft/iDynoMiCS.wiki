@@ -11,6 +11,9 @@ While we make the code available under a GNU GPL type open source licence called
 ### Where To Start: The Tutorial###
 - To get a better idea of what can be achieved using iDynomics, [this tutorial is the best place to start](https://github.com/kreft/iDynoMiCS/wiki/iDynomics-Tutorial).
 
+### Full Class Documentation ###
+- To fully understand our code, we comment our code using the doxygen documentation system. To get familiar with the underlying code, the documentation is [available here](http://www.biosciences-labs.bham.ac.uk/kreftlab/iDynomics/1_2/doxygen/)
+
 ### Wiki Pages on Installing and Running iDynomics ###
 - [Downloading the code to run iDynomics](https://github.com/kreft/iDynoMiCS/wiki/Downloading-the-code-to-run-iDynomics)
 - [Links to required and optional additional software for running iDynomics](https://github.com/kreft/iDynoMiCS/wiki/Links-to-Required-&-Optional-Software)
