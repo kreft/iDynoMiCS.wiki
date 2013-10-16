@@ -18,7 +18,7 @@ The next few parameters refer to more physical aspects of the domain. The **boun
 
 The **biofilmDiffusivity** parameter is a factor used to decrease solute diffusivity inside the biofilm. It is a multiplicative factor applied to the diffusivity in water. Values around 0.8 are common; values lower than 0.5 are rare.
 
-The **specificArea** parameter is used to describe the ratio between the carrier surface (substratum on which the biofilm grows) and the **bulk** compartment volume; this is where the physical volume of the system appears in the simulation definition. This parameter is expressed in units of m²/m3.
+The **specificArea** parameter is used to describe the ratio between the carrier surface (substratum on which the biofilm grows) and the **bulk** compartment volume; this is where the physical volume of the system appears in the simulation definition. This parameter is expressed in units of m²/m<sup>3</sup>.
 
 It is also necessary to define the behaviour at the boundaries of the **computationDomain**. A 2D simulation requires 4 boundary conditions and a 3D system requires 6. iDynoMiCS at this point includes only planar boundaries, but the extensible nature of the code means different shapes may be introduced (see the source code package _**simulator.geometry.shape**_ for details). The planar shape of a particular boundary is defined by the following mark-up:
 
