@@ -1,4 +1,6 @@
-The specific area of a system describes the relationship between the area of the surface on which biofilm can grow, and the volume of the bulk. This is comparable to surface-to-volume ratio: at least on iDynoMiCS developer was taught in primary school that polar bears try to minimise this to keep themselves warm, whereas elephants and their ears do the exact opposite!
+Most real-life systems modelled by iDynoMiCS are far too large for it to model the biofilm in its entirety, and so we instead use a small, representative area and scale up. However, as the bulk is assumed to be well mixed we can model it directly. Specific area is the ratio between the total surface on which the biofilm in the system can grow and the volume of the bulk: it is used to scale the magnitude of the effect that differences in solute concentrations in the bulk and in the biofilm have on one another. Obviously, if solute concentrations in the bulk are fixed, then specific area has no effect! 
+
+Specific area is comparable to surface-to-volume ratio: at least on iDynoMiCS developer was taught in primary school that polar bears try to minimise this to keep themselves warm, whereas elephants and their ears do the exact opposite!
 
 Consider a cuboid bioreactor with side length 1 metre: the volume of this bioreactor is 1 m<sup>3</sup> and the area available for biofilm growth is 6 m<sup>2</sup>, meaning that the specific area is 6 m<sup>2</sup>m<sup>-3</sup>.
 
