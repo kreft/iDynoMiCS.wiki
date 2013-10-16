@@ -1,0 +1,9 @@
+The specific area of a system describes the relationship between the area of the surface on which biofilm can grow, and the volume of the bulk. This is comparable to surface-to-volume ratio: at least on iDynoMiCS developer was taught in primary school that polar bears try to minimise this to keep themselves warm, whereas elephants and their ears do the exact opposite!
+
+Consider a cuboid bioreactor with side length 1 metre: the volume of this bioreactor is 1 m<sup>3</sup> and the area available for biofilm growth is 6 m<sup>2</sup>, meaning that the specific area is 6 m<sup>2</sup>m<sup>-3</sup>.
+
+In a smaller bioreactor of side length 0.1 m, the volume is now 0.001 m<sup>3</sup> and the area available for biofilm growth is now 0.06 m<sup>2</sup>, meaning that the specific area has increased 10-fold to 60 m<sup>2</sup>m<sup>-3</sup>.
+
+Carrier surfaces within the bioreactor may also increase the specific area. If we added 10 solid cubes of side length 0.1 m to bioreactor with side length 1 m, the bulk volume would decrease by just 0.01 m<sup>3</sup> but the area available for biofilm growth would increase by 0.6 m<sup>2</sup>, making the specific area 6.67 m<sup>2</sup>m<sup>-3</sup>.
+
+![My Unicorn](https://dl.dropboxusercontent.com/u/106663136/forum_posts/specificArea_diagram.png)
