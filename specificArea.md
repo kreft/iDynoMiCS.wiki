@@ -13,3 +13,6 @@ In a smaller bioreactor of side length 0.1 m, the volume is now 0.001 m<sup>3</s
 Carrier surfaces within the bioreactor may also increase the specific area. If we added 10 solid cubes of side length 0.1 m to bioreactor with side length 1 m, the bulk volume would decrease by just 0.01 m<sup>3</sup> but the area available for biofilm growth would increase by 0.6 m<sup>2</sup>, making the specific area 6.67 m<sup>2</sup>m<sup>-3</sup>.
 
 ![My Unicorn](https://dl.dropboxusercontent.com/u/106663136/forum_posts/specificArea_diagram_carrier.png)
+
+### Notes for developers:
+In the iDynoMiCS source code specificArea belongs to, and is set by, `simulator.geometry.Domain`. However, it is called in `simulator.geometry.Bulk` by `updateBulkByReaction()` (itself called by `updateBulk`) and by `updateBulkByGradient` (never called).
