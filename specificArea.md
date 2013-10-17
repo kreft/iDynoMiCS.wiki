@@ -16,3 +16,4 @@ Carrier surfaces within the bioreactor may also increase the specific area. If w
 
 ### Notes for developers:
 In the iDynoMiCS source code specificArea belongs to, and is set by, `simulator.geometry.Domain`. However, it is called in `simulator.geometry.Bulk` by `updateBulkByReaction()` (itself called by `updateBulk`) and by `updateBulkByGradient` (never called).
+In `updateBulkByReaction()` the rate of change of a solute concentration in the bulk is _dS/dT = D*( S<sub>in</sub> - S) + (**total biofilm reaction rate**)_. The total biofilm reaction is calculated as the average reaction rate over the biofilm domain, multiplied by the height of the domain (i.e. the average contribution of a column of biofilm), and then multiplied by the specific area.
