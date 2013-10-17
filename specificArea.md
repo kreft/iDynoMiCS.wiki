@@ -1,4 +1,4 @@
-Most real-life systems modelled by iDynoMiCS are far too large for it to model the biofilm in its entirety, and so we instead use a small, representative area and scale up. Specific area is the ratio between the total surface on which the biofilm in the system can grow and the volume of the bulk: it is used to scale the magnitude of the effect that differences in solute concentrations in the bulk and in the representative biofilm have on one another. The model bulk is also representative of the system bulk, although this is less of an issue as we only deal with concentrations. Obviously, if solute concentrations in the bulk are fixed then specific area has no effect.
+Specific area is the ratio between the total surface on which the biofilm in a system can grow, and the volume of the bulk: it is used to scale the magnitude of the effect that differences in solute concentrations between bulk and biofilm have on one another. Obviously, if solute concentrations in the bulk are fixed then specific area has no effect.
 
 Specific area is comparable to surface-to-volume ratio: at least on iDynoMiCS developer was taught in primary school that polar bears try to minimise this to keep themselves warm, whereas elephants and their ears do the exact opposite!
 
@@ -14,10 +14,10 @@ Carrier surfaces within the bioreactor may also increase the specific area. If w
 
 ![My Unicorn](https://dl.dropboxusercontent.com/u/106663136/forum_posts/specificArea_diagram_carrier.png)
 
+Most real-life systems modelled by iDynoMiCS are far too large for it to model the biofilm in its entirety, and so we instead use a small, representative area and scale up. The model bulk is also representative of the system bulk, although this is less of an issue as we only deal with concentrations. Instead of scaling by size from the model biofilm to the system biofilm, applying the specific area, and then scaling by size in the other direction, we take the shortcut of just applying the specific area between the model biofilm and the system biofilm.
+
+![My Unicorn](https://dl.dropboxusercontent.com/u/106663136/forum_posts/specificArea_concept_diagram.png)
+
 ### Notes for developers:
 In the iDynoMiCS source code specificArea belongs to, and is set by, `simulator.geometry.Domain`. However, it is called in `simulator.geometry.Bulk` by `updateBulkByReaction()` (itself called by `updateBulk()`) and by `updateBulkByGradient()` (never called).
 In `updateBulkByReaction()` the rate of change of a solute concentration in the bulk is _dS/dT = D*( S<sub>in</sub> - S) + (**total biofilm reaction rate**)_. The total biofilm reaction is calculated as the average reaction rate over the biofilm domain, multiplied by the height of the domain (i.e. the average contribution of a column of biofilm), and then multiplied by the specific area.
-
-Instead of scaling by size from the model biofilm to the system biofilm, applying the specific area, and then scaling by size in the other direction, we take the shortcut of just applying the specific area between the model biofilm and the system biofilm.
-
-![My Unicorn](https://dl.dropboxusercontent.com/u/106663136/forum_posts/specificArea_concept_diagram.png)
