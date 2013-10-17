@@ -14,7 +14,7 @@ Carrier surfaces within the bioreactor may also increase the specific area. If w
 
 ![My Unicorn](https://dl.dropboxusercontent.com/u/106663136/forum_posts/specificArea_diagram_carrier.png)
 
-Most real-life systems modelled by iDynoMiCS are far too large for it to model the biofilm in its entirety, and so we instead use a small, representative area and scale up. The model bulk is also representative of the system bulk, although this is less of an issue as we only deal with concentrations. Instead of scaling by size from the model biofilm to the system biofilm, applying the specific area, and then scaling by size in the other direction, we take the shortcut of just applying the specific area between the model biofilm and the system biofilm.
+Most real-life systems modelled by iDynoMiCS are far too large for it to model the biofilm in its entirety, and so we instead use a small, representative area and scale up. The model bulk is also representative of the system bulk, although this is less of an issue as we only deal with concentrations. Instead of scaling by size from the model biofilm to the system biofilm, applying the specific area, and then scaling by size in the other direction, we take the shortcut of just applying the specific area between the model biofilm and the system biofilm as this is equivalent.
 
 ![My Unicorn](https://dl.dropboxusercontent.com/u/106663136/forum_posts/specificArea_concept_diagram.png)
 
