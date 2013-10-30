@@ -16,7 +16,7 @@ and so from time _t_ to time _(t + Δt)_ we add _Y<sub>P</sub> C μ Δt_ to the 
 ### Autocatalytic reaction dynamics
 By autocatalytic, we mean that the particle catalysing the reaction is itself changed by the reaction.
 
-The rate of change of the mass of this catalytic particle is then
+The rate of change of the mass of this **catalytic particle** is then
 
 _dC/dt = Y<sub>C</sub> C(t) μ_.
 
@@ -26,7 +26,7 @@ _C(t + Δt) = C(t) e<sup>Y<sub>C</sub> μ Δt</sup>_
 
 and so from time _t_ to time _(t + Δt)_ we add _C(t) (e<sup>Y<sub>C</sub> μ Δt</sup> - 1)_ to the catalytic particle mass.
 
-Now, the rate of change of the mass of any other particle due to this reaction is 
+Now, the rate of change of the mass of **any other particle** due to this reaction is 
 
 _dP/dt = Y<sub>P</sub> C(t) μ_
 
