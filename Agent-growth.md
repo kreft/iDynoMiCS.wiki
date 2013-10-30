@@ -3,7 +3,7 @@ To model the growth of an `ActiveAgent` in iDynoMiCS we loop through each reacti
 ### Non-autocatalytic reaction dynamics
 If a reaction is not autocatalytic then we assume the mass of the catalytic particle is constant throughout the timestep; this is a simplification as it may be changed by other reactions, but it makes calculation a _lot_ easier.
 
-The rate of change of the mass of some particle _P_ due to a reaction with rate μ, (constant) catalytic particle mass _C_ and yield _Y<sub>P</sub>_, is
+The rate of change of the mass of some particle _P_ due to a reaction with specific rate μ, catalytic particle mass _C_ and yield _Y<sub>P</sub>_, is
 
 _dP/dt = Y<sub>P</sub> C μ_.
 
