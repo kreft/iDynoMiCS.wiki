@@ -1,4 +1,4 @@
-To model the growth of a cell in iDynoMiCS we loop through each reaction, finding the cellular mass of the particle catalysing the reaction and the specific reaction rate for that cell. We then loop through all particles in the cell, calculating the new particle mass in one of two different ways depending on whether the reaction is _autocatalytic_ or not.
+To model the growth of an `ActiveAgent` in iDynoMiCS we loop through each reaction, finding the cellular mass of the particle catalysing the reaction and the specific reaction rate for that cell. We then loop through all particles in the cell, calculating the new particle mass in one of two different ways depending on whether the reaction is _autocatalytic_ or not.
 
 ### Non-autocatalytic reaction dynamics
 If a reaction is not autocatalytic then we assume the mass of the catalytic particle is constant throughout the timestep; this is a simplification as it may be changed by other reactions, but it makes calculation a _lot_ easier.
