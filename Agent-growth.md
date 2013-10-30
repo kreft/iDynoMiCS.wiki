@@ -11,7 +11,7 @@ This is easily solved to
 
 _P(t) = Y<sub>P</sub> C μ t_
 
-and so from time _t_ to time _(t + Δt)_ we add _Y<sub>P</sub> C μ Δt_.
+and so from time _t_ to time _(t + Δt)_ we add _Y<sub>P</sub> C μ Δt_ to the particle mass.
 
 ### Autocatalytic reaction dynamics
 By autocatalytic, we mean that the particle catalysing the reaction is itself changed by the reaction.
@@ -24,7 +24,7 @@ This has solution
 
 _C(t + Δt) = C(t) e<sup>Y<sub>C</sub> μ Δt</sup>_
 
-and so from time _t_ to time _(t + Δt)_ we add _C(t) (e<sup>Y<sub>C</sub> μ Δt</sup> - 1)_.
+and so from time _t_ to time _(t + Δt)_ we add _C(t) (e<sup>Y<sub>C</sub> μ Δt</sup> - 1)_ to the catalytic particle mass.
 
 Now, the rate of change of the mass of any other particle due to this reaction is 
 
@@ -46,6 +46,6 @@ and so,
 
 _P(t + Δt) = P(t) + C(t) Y<sub>P</sub>/Y<sub>C</sub> (e<sup>Y<sub>C</sub> μ Δt</sup> - 1)_.
 
-From time _t_ to time _(t + Δt)_ we add _C(t) Y<sub>P</sub>/Y<sub>C</sub> (e<sup>Y<sub>C</sub> μ Δt</sup> - 1)_.
+From time _t_ to time _(t + Δt)_ we add _C(t) Y<sub>P</sub>/Y<sub>C</sub> (e<sup>Y<sub>C</sub> μ Δt</sup> - 1)_ to the particle mass.
 
 Now, as for the catalytic particle _Y<sub>P</sub> = Y<sub>C</sub>_, and so _Y<sub>P</sub>/Y<sub>C</sub> = 1_, we don't need to worry about calculating these differently. 
