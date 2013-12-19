@@ -6,7 +6,11 @@ iDynoMiCS has been developed by an international team of researchers in order to
 
 We hope that non programmers will be able to use the software for a range of projects without having to be able to program Java since the properties of microbial species can be specified in an input file, and many options are also accessible by editing the input file. The current code and any future additions are made available upon publication of the work describing the respective code or additional features.
 
-While we make the code available under a GNU GPL type open source licence called CeCILL, we ask you to register for free before you download the code. This will help us find out how many scientists are using iDynoMiCS, which we will use to support future grant applications to further develop the code, which in turn is in your interest. Also, any updates and questions from the user community will be accessible to registered users who do not opt out of subscribing to our user forum. 
+While we make the code available under a GNU GPL type open source licence called CeCILL, we ask you to register on the mailing list while using the code. This will help us find out how many scientists are using iDynoMiCS, which we will use to support future grant applications to further develop the code, which in turn is in your interest. Also, any updates and questions from the user community will be accessible to registered users. 
+
+### Latest News ###
+- A new [online tool to generate iDynoMiCS protocol files](http://www.biosciences-labs.bham.ac.uk/kreftlab/iDynomics/protocolMaker/index.php) was released in December 2013. This eases the process of designing a simulation.
+- Version 1.2 of iDynoMiCS was released in October 2013
 
 ### Where To Start: The Tutorial###
 - To get a better idea of what can be achieved using iDynomics, [this tutorial is the best place to start](https://github.com/kreft/iDynoMiCS/wiki/iDynomics-Tutorial).
