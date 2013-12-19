@@ -2,6 +2,8 @@
 
 In iDynoMiCS simulations, it is assumed that the solute fields are always in steady-state with respect to biomass growth because solute consumption/production and diffusion occur very fast (on the order of seconds) compared to growth of biomass (which occurs on the order of hours to days). Therefore, at each time step it is possible to compute the steady-state solute profile within the computation domain. iDynoMiCS allows one to use different solvers to compute these fields, but by default uses an iterative multi-grid method. In the protocol file, a **solver** mark-up defines parameters for the solver.
 
+**Note that if you are using the protocol file generator, this section is completed automatically with default values. Should you wish to change these values, you will have to do this manually once the XML file is generated and downloaded**
+
 ![solver_markup](http://www.biosciences-labs.bham.ac.uk/kreftlab/idynomics/tutorial_images/solvers1.jpg)
 
 In this mark-up, you must specify the type of solver to use (via the **class** attribute), a name for the solver (the **name** attribute) and the computation domain in which the solver is being used (the **domain** attribute). Other parameters are particular to the solver being used.
