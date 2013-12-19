@@ -8,14 +8,14 @@ We will go through each part of an example protocol file and explain what each p
 
 This is a large section of the tutorial and is split into the following sections. We suggest you work through each in order. If you are reading the PDF version of this tutorial on screen, clicking on the section will take you to the relevant page on the iDynoMiCS wiki on github. The information in this document is however the same as that found on the wiki.
 
-### A. [Defining the Simulation](https://github.com/kreft/iDynoMiCS/wiki/Defining-the-Simulation)
-### B. [Starting from Previous State Files](https://github.com/kreft/iDynoMiCS/wiki/Starting-from-Previous-State-Files)
-### C. [Defining Solutes and Particle Types](https://github.com/kreft/iDynoMiCS/wiki/Defining-Solutes-and-Particle-Types)
-### D. [Defining the World](https://github.com/kreft/iDynoMiCS/wiki/Defining-the-World)
-### E. [Specifying Reactions](https://github.com/kreft/iDynoMiCS/wiki/Reactions)
+### A. [Defining the Simulation (Protocol File Generator Screen 1)](https://github.com/kreft/iDynoMiCS/wiki/Defining-the-Simulation)
+### B. [Starting from Previous State Files (Protocol File Generator Screen 1)](https://github.com/kreft/iDynoMiCS/wiki/Starting-from-Previous-State-Files)
+### C. [Defining Solutes and Particle Types (Protocol File Generator Screens 2 & 3)](https://github.com/kreft/iDynoMiCS/wiki/Defining-Solutes-and-Particle-Types)
+### D. [Defining the World (Protocol File Generator Screen 4)](https://github.com/kreft/iDynoMiCS/wiki/Defining-the-World)
+### E. [Specifying Reactions (Protocol File Generator Screen 5)](https://github.com/kreft/iDynoMiCS/wiki/Reactions)
 ### F. [Setting up the Solute Fields and Pressure Solvers](https://github.com/kreft/iDynoMiCS/wiki/Solute-Fields-and-Pressure-Solvers)
-### G. [Setting up the agentGrid](https://github.com/kreft/iDynoMiCS/wiki/agentGrid)
-### H. [Specifying Species](https://github.com/kreft/iDynoMiCS/wiki/Species)
+### G. [Setting up the agentGrid (Protocol File Generator Screen 6)](https://github.com/kreft/iDynoMiCS/wiki/agentGrid)
+### H. [Specifying Species (Protocol File Generator Screen 7)](https://github.com/kreft/iDynoMiCS/wiki/Species)
 
 ***
 ### [Back to Tutorial Main Menu](https://github.com/kreft/iDynoMiCS/wiki/iDynomics-Tutorial) ###
