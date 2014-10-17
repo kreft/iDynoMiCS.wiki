@@ -114,7 +114,7 @@ bulk-grid-points get set back to bulk-value
 > outer: the upper border of the loop
 > maxorder: the absolute border for the solution
 
-> ## Loop at additional attempts:(example with outer=2).
+> ## Loop at additional attempts (example with outer=2).
 > * The loop sets in after solveCoarsest.
 > * Initloop with one order higher -> order 2 gets set.
 > * Relax order 2.
