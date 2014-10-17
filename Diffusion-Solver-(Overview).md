@@ -30,12 +30,20 @@ solves the uptake-rate according to the kinetics specified in the solver. Influe
 > This is actually relaxing  -> "solving" the current grid. 
 
 Calculates h (total size of the System in µm / number of grid-elements) and h2i -> for computing L-Operator.
-Takes an element of the grid, that is in boundarylayer or biomass-domain and sets up the neighbouring elemts, (fillDiff) using h2i for computeLop (L-Operator) and computeDiffLop (derivate) 
+Takes an element of the grid, that is in boundarylayer or biomass-domain and sets up the neighbouring elemts, (fillDiff) using h2i for computeLop (L-Operator) and computeDiffLop (derivate)
+
 > (lop & dlop are basically the diffusive computations)
 
 computes the residual (res) out of lop, _rhs and dlop and
 substracts the residual from the conc-Grid.
 negative concentrations get set to zero.
+
+### computeLop (1D-Case)
+Formula: 
+0,5x(**diff**[point]+**diff**[below]) x (**Value**[point]-**Value**[below]) + 0,5x(**diff**[point]+**diff**[above]) x (**Value**[point]-**Value**[above]))-**Reaction**[point]
+
+Basically makes the Average of the Diffusivity between two neighbouring Points and multiplies it by the Concentration-Difference of the two points. The Reaction is substracted from that value, because that would be the uptake of the cells at that particular point
+> diffLop is just the derivate of that formula, derived by the Concentration
 
 ## initLoop
 interpolates from solved coarsest grid to one grid finer and sets _rhs to 0
