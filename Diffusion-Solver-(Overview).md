@@ -1,3 +1,36 @@
+# Introduction:
+
+The Diffusion-Solver simulates the diffusive Influence on the System. Normally, Diffusion is time-dependent, but in the steady-state-solver, it is assumed, that the diffusion is an order faster than the cell-reactions and, that a steady-state is reached in each time-step, where the uptake-reaction of the cell and the  local diffusion are in equilibrium. 
+In that case, the Diffusivity mainly influences the uptake-radius of the cell, since a cell technically has access to a larger amount of substrate, if it diffuses fast.
+
+The Simulation is split in time-steps. During one time-step, the medium diffuses and the uptake-rate of the cells is computed. After one time-step, the cells consume medium, grow and generate pressure (by simply taking up more space now).
+So, a small time-step can cause errors, because the equilibrium might not already be reached by the end of the time-step, while a large time-step causes an error, because the cells are not growing often enough. 
+
+The Diffusion-Solver works with a multigrid-algorithm, which means, that the domain is stored into multiple grids of different resolution. 
+If you have a 9x9 domain, your solver will generate a 5x5 and a 3x3-grid from it. This is necessary, because solving the problem on the fine grid would take a lot of iterations. Solving on the coarse grid however, takes less iterations, but produces a more rough solution. Combining these two options is a good way of solving the system in an adequate time with adequate precision. 
+
+But how precise can we actually be? That is a good question, because you actually never know what the real solution should look like. All you can do is estimate the reachable precision and then iterate until you are satisfyingly close. To do this, we use a Truncation-Error and the Residual. Those two are computed pretty similar, but the Truncation-Error is our breakup-criterion, and therefore only gets computed once for a loop. 
+The Residual however is computed after each loop and compared to the Truncation-Error. Is it low enough? If yes, success. If not, give it another run. 
+
+The Solver is based on looped processes. At the start, it creates the coarsest grid it can, using the values from the last time-step, respectively the initial conditions. How coarse this grid is depends on your domain. If you have 9x9, the coarsest will be 3x3. If you have 17x9, the coarsest will be 5x3. Every created dimension has (2^x)+1 grid-points (because is has 2^x Elements and Points=Elements+1). How coarse the coarsest grid will be is calculated by making the logarithm to base 2 of the smallest dimension of your domain. The result is the amount of grids that can be produced (called orders in the program). The maxOrder is your finest grid (your basic domain), while order 0 will be your coarsest. 
+
+The most important part is: you have your coarse grid now, and it's filled with the old values (respectively those of the bulk-layer, because those never change). This coarse grid gets relaxed (matrix-relaxation-method), which basically means, its getting iterated. After a fixed number of iterations, the grid gets interpolated to the next finer order. This new grid then gets relaxed again and some error-estimation is done in the background (for example setting the TruncationError). 
+Now, the Solver overwrites the coarse grid, by filling in the last values again and doing the same iterations. This is important, because your previous grid (that is now stored in order 1), has gone through additional iteration and comparing these two solutions can give you the means to estimate the error (the Residual). 
+So now, you have an iterated fine grid of order 1 and have calculated an error of the solver. If this is sufficiently low, the solver will break this cycle and go to the next solving-step. If not, it gives it another go.
+
+Most of the time, your grid will have more than order 0 and 1, so the produced grid is not fine enough yet. 
+That's why the Solver will now make a second loop with order 0,1 and 2. 
+It does basically the same again, just on 3 Levels now, but this time, it is important to compute a coarse grid out of a fine one (for error-computation). 
+This process is called restriction. It's quite similar to interpolation, but this time, you actually want to make fewer points out of many. Using an interpolation would always give you the value of the middle-node, because it's weighted much higher than the surrounding values. Therefore, there are specific weighting-algorithms, that are used to “blur” your grid and produce a coarser version, that nevertheless incorporates every value. 
+This loop will also set a new Truncation-Error and compare the recent error to it at the end. If the precision is sufficient, the loop is done and if this fine order is actually your basic domain, you are done. If not, the loop now makes the same process with the additional order 3 and so on. 
+
+The Solver is finished, your error is ignorably small and the concentration-grid seems fine. 
+The last thing to do now is copying this solution in your real grid. 
+The Solver operates on computational grids, because he constantly overwrites these and applies computations to them. The real grid however stores the actually computed values and gets overwritten only, when the solver is finished. This is also the grid your values are taken from, when referring to the former time-step.
+
+After this short introduction, you might want to have a look at the code itself, because I didn't go into detail about all the operations the Solver does. 
+Below, you will find explanations of the most important methods inside the code.
+
 > ### solveDiffusion by Simulator invokes: 
 
 # stepSolveDiffusion (the core-method of the diffusion-Solver)
