@@ -30,6 +30,18 @@ The Solver is finished, your error is ignorably small and the concentration-grid
 The last thing to do now is copying this solution in your real grid. 
 The Solver operates on computational grids, because he constantly overwrites these and applies computations to them. The real grid however stores the actually computed values and gets overwritten only, when the solver is finished. This is also the grid your values are taken from, when referring to the former time-step.
 
+### The computational Grids:
+
+The Solver basically works with 6 internal grids.
+The first and most obvious one is the conc.-Grid, that stores our actual values. 
+
+The Next two are reac and diffreac. Reac is the Raction-Grid, that gets filled by updateReacRateAndDiffRate and holds the values necessary to compute the Uptake of the cells during the calculation (used in computeLop). Diffreac is the derivative of that grid and necessary, because we also compute a differential L-Operator, and therefore need this value too.
+
+Itau and itemp are two very similar grids. They get filled by simply computing a residual during downward 1 and 2. Itau is then used to set the Truncation-error, while the norm of itemp (for temporal) is the actual residual, that is used for the break-criterion. 
+
+During one vCycle, and after the truncError has been set, itemp gets substracted from itau. This itau is then written in rhs, the last grid we use. Rhs is used during computeLop, because the change of Concentration is computed by: (lop-rhs)/dlop. 
+While the other grids are only set to 0 in ResetMultiGrids, rhs also gets set back during initLoop, which gets called after every seperate vCycle and while the Other Grids constantly overwrite themselves, rhs is preserved during one vCycle, making it the sum of all “itau - itemp” in this vCycle. 
+
 After this short introduction, you might want to have a look at the code itself, because I didn't go into detail about all the operations the Solver does. 
 Below, you will find explanations of the most important methods inside the code.
 
