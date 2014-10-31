@@ -42,10 +42,19 @@ Itau and itemp are two very similar grids. They get filled by simply computing a
 During one vCycle, and after the truncError has been set, itemp gets substracted from itau. This itau is then written in rhs, the last grid we use. Rhs is used during computeLop, because the change of Concentration is computed by: (lop-rhs)/dlop. 
 While the other grids are only set to 0 in ResetMultiGrids, rhs also gets set back during initLoop, which gets called after every seperate vCycle and while the Other Grids constantly overwrite themselves, rhs is preserved during one vCycle, making it the sum of all “itau - itemp” in this vCycle. 
 
-After this short introduction, you might want to have a look at the code itself, because I didn't go into detail about all the operations the Solver does. 
-Below, you will find explanations of the most important methods inside the code.
+### Iteration-Schemes in time-dependent case:
 
-> ### solveDiffusion by Simulator invokes: 
+We assume that (conc(t+1)-conc(t))/delta(t) approximates dc/dt. This is equal to the System-Constant D*dt/h² (Diffusivity*time/space²) times the gradient of the System. 
+The best approximation for the gradient is, that grad(t+1/2) is a good estimation for the variable gradient in time. For small timesteps, grad(t+1/2) is close to grad(t), which gives us the forward-Euler formula. 
+This might be inaccurate, but it is a good estimation, that does not require any knowledge of t+1. We use this as a Predictor.
+Next, we can use a Corrector to earn a more accurate Solution. 
+Since we now have values for t+1, we can make the assumption, that grad(t+1/2) = 1/2*(grad(t)+grad(t+1)) and finally get the Crank Nicholson Formula: 
+(conc(t+1)-conc(t))/delta(t)=Diffusivity*timestep/(space)²*1/2*(gradient(t+1)+gradient(t)). 
+
+> After this short introduction, you might want to have a look at the code itself, because I didn't go into detail about all the operations the Solver does. 
+> Below, you will find explanations of the most important methods inside the code.
+
+### the Code in Detail:
 
 # stepSolveDiffusion (the core-method of the diffusion-Solver)
 
@@ -57,7 +66,7 @@ this method sets every computational Grid to 0 (Grids, that are not used over th
 ### solveCoarsest 
 solves the Grid on the coarsest level by resetting the values to sBulk(out of computation) or the former timestep-value (always saved at the end of Solving) and then relaxing (Matrix-relaxation-method) it.
 
-## setSoluteGridToBulk (bzw LastTimeStep)
+## setSoluteGridToBulk (respectively LastTimeStep)
 sets the values to those of the last timestep for computed points (boundary layer and biomass) and to bulk for non-computed points (perfectly mixed medium above the boundary-layer).
 
 # relax
